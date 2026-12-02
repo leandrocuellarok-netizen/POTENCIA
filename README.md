@@ -22,8 +22,14 @@ Sitio institucional de María Eugenia Talerico y plataforma pública POTENCIA.
 ## Portada
 
 - Presentación protagonista de María Eugenia Talerico.
-- Texto breve de autoría de María Eugenia (pendiente de recibir y aprobar).
-- Video reciente de su canal de YouTube (pendiente de URL).
+- Presentación biográfica:
+  > María Eugenia Talerico es una abogada penalista y dirigente política argentina, exvicepresidenta de la Unidad de Información Financiera (2016–2020) y fundadora de la asociación civil "Será Justicia". Actualmente lidera el espacio POTENCIA en la provincia de Buenos Aires, impulsando una agenda liberal republicana como tercera vía centrada en la calidad institucional y la lucha contra la corrupción.
+- Video destacado: [YouTube Shorts](https://www.youtube.com/shorts/g9DRNV9kBlI).
+- Texto destacado con atribución:
+  > Sobre la situación económica, consideró que el Gobierno “todavía no entiende que tenemos 2 economías y que hay que desarrollar la economía que da trabajo: construcción, industria, comercio, pesca....” además de la que aporta dólares. También cuestionó la derogación de las PASO: “Con la derogación de las PASO también no nos están dejando alternativa”. Y sobre la oposición, planteó que el oficialismo apuesta a ganar por temor a lo que representa el kirchnerismo: “Ese pasado es un espanto cada vez que se muestra”.
+  >
+  > Crédito: Noticias & Protagonistas. 2 de diciembre de 2026.
+- Mantener la atribución y el crédito visibles junto al texto; no presentar las declaraciones como texto institucional propio.
 - No publicar textos ni videos atribuidos a ella sin validar la fuente y autorización.
 
 ## Pie de página
