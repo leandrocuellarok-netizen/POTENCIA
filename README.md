@@ -32,6 +32,8 @@ Sitio estático, responsive y accesible, sin backend ni dependencias de base de 
 
 Se documentó un primer conjunto de fuentes para desarrollar el mapa electoral y el Radar Legislativo. El inventario, el alcance y las limitaciones se encuentran en [DATA_SOURCES.md](DATA_SOURCES.md). Las fuentes deben volver a verificarse al momento de cada importación.
 
+La portada ahora enlaza la ficha oficial de cartografía electoral IDEBA / IGN y distingue explícitamente la maqueta conceptual de un mapa geográfico operativo. No se publican límites territoriales hasta validar el archivo y sus geometrías.
+
 ## Criterios del Observatorio
 
 - El mapa electoral deberá utilizar geometrías y resultados provenientes de fuentes oficiales identificadas.
