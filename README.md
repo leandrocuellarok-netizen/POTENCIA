@@ -34,6 +34,8 @@ Se documentó un primer conjunto de fuentes para desarrollar el mapa electoral y
 
 La portada ahora enlaza la ficha oficial de cartografía electoral IDEBA / IGN y distingue explícitamente la maqueta conceptual de un mapa geográfico operativo. No se publican límites territoriales hasta validar el archivo y sus geometrías.
 
+Las páginas públicas del Observatorio ya cuentan con versiones HTML adaptadas a la identidad visual del sitio: `observatorio/metodologia.html` y `observatorio/fuentes.html`. Los documentos Markdown originales se conservan como registro técnico editable.
+
 ## Metodología pública
 
 Se incorporó `RADAR_METODOLOGIA.md` como documento de diseño. Explicita los estados de evidencia, la ficha mínima de cada indicador, los límites de comparación y las condiciones previas para cualquier ranking. No contiene mediciones ni calificaciones: el Radar sigue en etapa metodológica.
