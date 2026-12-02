@@ -16,3 +16,6 @@
 
 /* Logo institucional completo a la derecha del encabezado */
 .brand-secondary{display:flex;align-items:center;justify-content:center;width:92px;height:102px;flex:none;margin-left:8px}.brand-secondary img{display:block;width:100%;height:100%;object-fit:contain;object-position:center}@media(max-width:900px){.brand-secondary{width:78px;height:88px}}@media(max-width:700px){.brand-secondary{width:54px;height:60px;margin-left:0}.header-inner{gap:10px}}
+
+/* Encabezado con un único logo completo a la derecha */
+.header-inner{justify-content:flex-end}.head-right{margin-right:auto}.brand-secondary{width:112px;height:104px;margin-left:20px}.hero{grid-template-columns:1fr}.hero-copy{max-width:760px}.hero-baseline{left:0}@media(max-width:900px){.brand-secondary{width:88px;height:88px;margin-left:12px}}@media(max-width:700px){.header-inner{justify-content:space-between}.head-right{margin-right:0}.brand-secondary{width:60px;height:64px;margin-left:0}}
