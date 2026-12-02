@@ -14,7 +14,10 @@ https://catalogo.datos.gba.gob.ar/dataset/secciones-electorales
 - El catálogo describe las secciones electorales y su relación con los partidos bonaerenses.
 - Ofrece recursos cartográficos en Shapefile, GeoJSON y KML, con referencia EPSG:4326 / WGS 84.
 - También publica listados en CSV y XLS.
-- La ficha consultada menciona un recurso de listado actualizado a noviembre de 2026 y una actualización general del conjunto en agosto de 2026. Hay que comprobar el metadato del archivo descargable elegido antes de incorporarlo.
+- La ficha general del dataset declara licencia Creative Commons Attribution 4.0 y fecha de actualización del conjunto: 14 de agosto de 2026.
+- La ficha específica del recurso cartográfico indica como último cambio el 4 de noviembre de 2026. Se conservan ambas fechas porque describen niveles distintos de metadatos.
+- Recurso cartográfico consultado: https://catalogo.datos.gba.gob.ar/dataset/secciones-electorales/archivo/8f3acc5e-a6ed-43eb-bba0-0c1dea304941
+- La ficha del recurso ofrece un archivo ZIP con Shapefile, GeoJSON y KML en EPSG:4326 / WGS 84. La descarga del archivo no pudo verificarse en este entorno; por eso todavía no se integra ninguna geometría al sitio.
 
 Fuente primaria de servicios geográficos indicada por el catálogo:
 https://geoserver.ideba.gba.gob.ar/geoserver/wfs
