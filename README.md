@@ -71,3 +71,7 @@ No se conecta Supabase en esta etapa. POTENCIA requiere un proyecto independient
 ## Publicación
 
 Se incorporó un workflow de GitHub Pages. Para activarlo, configurar GitHub Pages en Settings → Pages y seleccionar **GitHub Actions** como fuente de publicación.
+
+## Validación automática
+
+Antes de cada publicación, GitHub Actions ejecuta `node scripts/validate-site.mjs`. La comprobación revisa IDs duplicados, destinos de anclas internas, existencia de recursos locales, enlaces externos abiertos en pestaña nueva con atributos seguros, atributos `alt` de imágenes, título accesible del video y presencia de las secciones institucionales requeridas. Si encuentra un error, detiene el despliegue para evitar publicar una versión rota.
