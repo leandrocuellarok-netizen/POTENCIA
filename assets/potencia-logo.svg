@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-labelledby="title desc">
+  <title id="title">potencia</title><desc id="desc">Globo de diálogo bordó con corazón blanco y palabra potencia en negro.</desc>
+  <path fill="#A7192C" d="M200 72c-41.4 0-75 33.6-75 75 0 27.2 14.5 50.9 36.2 64.1L125 270l38.5-57.1c11 5.8 23.5 9.1 36.5 9.1 41.4 0 75-33.6 75-75s-33.6-75-75-75Z"/>
+  <path fill="#fff" d="M200 176.3c-18.4-16.1-26.2-26.2-26.2-38.1 0-10.1 7.2-17.2 17-17.2 5.8 0 10.2 2.8 13.2 8 3.1-5.2 7.6-8 13.3-8 9.8 0 17 7.1 17 17.2 0 11.9-8.1 22-27.3 38.1l-3.5 3-3.5-3Z"/>
+  <text x="200" y="319" fill="#262426" font-family="Arial,Helvetica,sans-serif" font-size="51" font-weight="700" letter-spacing="-2.8" text-anchor="middle">potencia</text>
+</svg>

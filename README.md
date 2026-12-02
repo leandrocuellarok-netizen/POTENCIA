@@ -1,71 +1,63 @@
-# POTENCIA — Bonaerense
+# POTENCIA
 
-Sitio institucional de María Eugenia Talerico y plataforma pública POTENCIA.
+Sitio institucional de María Eugenia Talerico y plataforma pública de POTENCIA en la provincia de Buenos Aires.
 
-## Dirección del proyecto
+## Identidad visual
 
-- Marca principal: **POTENCIA**.
-- Descriptor territorial: **Bonaerense**.
-- La portada no tiene un enlace "Inicio" en el menú.
-- En el extremo derecho del encabezado se muestran tres accesos discretos a X:
-  - [@eugetale](https://x.com/eugetale)
-  - [@PotenciaBA](https://x.com/PotenciaBA)
-  - [@serajusticiaok](https://x.com/serajusticiaok)
+- Marca principal: POTENCIA.
+- Descriptor territorial: Bonaerense, cuando corresponda.
+- Identidad basada en el logotipo suministrado: blanco, bordó (#A7192C) y negro.
+- No utilizar una estética tecnológica azul ni alterar la marca.
 
-## Navegación principal
+## Primera versión del sitio
 
-1. Observatorio Republicano IA
-2. Radar Legislativo
-3. María Eugenia en los medios
-4. Prensa
+Sitio estático, responsive y accesible, sin backend ni dependencias de base de datos.
 
-## Portada
+- Portada institucional y presentación biográfica.
+- Observatorio Republicano IA: estructura visual inicial para mapa electoral y Radar de Transparencia.
+- Radar Legislativo: sección inicial identificada como en preparación.
+- María Eugenia en los medios: video y declaraciones atribuidas a Noticias & Protagonistas (2 de diciembre de 2026).
+- Prensa: estructura para comunicados, biografía, fotografías y contacto.
+- Navegación móvil y enlaces a las tres cuentas de X proporcionadas.
 
-- Presentación protagonista de María Eugenia Talerico.
-- Presentación biográfica:
-  > María Eugenia Talerico es una abogada penalista y dirigente política argentina, exvicepresidenta de la Unidad de Información Financiera (2016–2020) y fundadora de la asociación civil "Será Justicia". Actualmente lidera el espacio POTENCIA en la provincia de Buenos Aires, impulsando una agenda liberal republicana como tercera vía centrada en la calidad institucional y la lucha contra la corrupción.
-- Video destacado: [YouTube Shorts](https://www.youtube.com/shorts/g9DRNV9kBlI).
-- Texto destacado con atribución:
-  > Sobre la situación económica, consideró que el Gobierno “todavía no entiende que tenemos 2 economías y que hay que desarrollar la economía que da trabajo: construcción, industria, comercio, pesca....” además de la que aporta dólares. También cuestionó la derogación de las PASO: “Con la derogación de las PASO también no nos están dejando alternativa”. Y sobre la oposición, planteó que el oficialismo apuesta a ganar por temor a lo que representa el kirchnerismo: “Ese pasado es un espanto cada vez que se muestra”.
-  >
-  > Crédito: Noticias & Protagonistas. 2 de diciembre de 2026.
-- Mantener la atribución y el crédito visibles junto al texto; no presentar las declaraciones como texto institucional propio.
-- No publicar textos ni videos atribuidos a ella sin validar la fuente y autorización.
+## Archivos
 
-## Pie de página
-
-- Contacto institucional y newsletter.
-- Instagram, X, LinkedIn, YouTube y Facebook oficiales verificados.
-- Correo institucional.
-- Aviso legal y política de privacidad.
-
-## Plan de implementación por etapas
-
-1. Sitio institucional y mapa electoral navegable.
-2. Base de datos, fuentes y metodología pública del Radar de Transparencia.
-3. IA documental y sala de prensa automatizada.
+- index.html: estructura y contenido.
+- styles.css: identidad visual y diseño responsive.
+- script.js: navegación móvil.
+- assets/potencia-logo.svg: versión vectorial web basada en el logotipo suministrado.
+- assets/potencia-isotipo.svg: isotipo para favicon y recursos gráficos.
 
 ## Criterios del Observatorio
 
-- Datos con fuente, fecha, alcance y metodología.
-- Distinguir "sin datos disponibles" de incumplimiento.
-- Evitar rankings o conclusiones sin metodología pública, comparable y auditable.
-- La IA debe citar los documentos consultados y reconocer incertidumbre.
+- El mapa electoral deberá utilizar geometrías y resultados provenientes de fuentes oficiales identificadas.
+- Cada indicador deberá incluir fuente, fecha de actualización, alcance y metodología.
+- “Sin datos disponibles” no equivale a incumplimiento.
+- No publicar rankings sin metodología pública, comparable y auditable.
+- La IA deberá citar documentos consultados y reconocer incertidumbre.
 - No inferir preferencias políticas individuales ni crear perfiles sensibles.
 
-## Integración Supabase
+## Próximas etapas
 
-Supabase se incorporará cuando exista un proyecto dedicado a POTENCIA. El proyecto accesible actualmente en la cuenta está identificado como "Comunicadores Libres" y no debe reutilizarse para esta plataforma.
+1. Incorporar fotografía oficial de María Eugenia Talerico y materiales de prensa validados.
+2. Integrar el mapa electoral navegable con datos y geometrías oficiales.
+3. Publicar la metodología del Radar de Transparencia y su catálogo de fuentes.
+4. Desarrollar Radar Legislativo con fuentes parlamentarias oficiales.
+5. Habilitar contacto y newsletter con correo confirmado, consentimiento, confirmación y baja sencilla.
+6. Incorporar IA documental cuando exista un repositorio documental confiable y trazable.
 
-Variables previstas (no incluir secretos en el repositorio):
-- `NEXT_PUBLIC_SUPABASE_URL`
-- `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY`
+## Pendientes de validación
 
-Nunca exponer claves `service_role` o secretas en el navegador.
+- Fotografía oficial de María Eugenia Talerico.
+- Correo institucional de prensa.
+- URLs oficiales verificadas de Instagram, LinkedIn, YouTube y Facebook.
+- Materiales de prensa y textos institucionales aprobados.
+- Fuentes, geometrías y datasets oficiales para los módulos territoriales y legislativos.
 
-## Contenido pendiente
+## Supabase y servicios externos
 
-- URL del video de YouTube reciente.
-- Texto breve escrito y aprobado por María Eugenia Talerico.
-- URLs oficiales de Instagram, LinkedIn, YouTube y Facebook.
-- Correo institucional de contacto.
+No se conecta Supabase en esta etapa. POTENCIA requiere un proyecto independiente y autorización explícita antes de integrar servicios pagos o credenciales. No reutilizar el proyecto de Comunicadores Libres. No guardar secretos en el repositorio.
+
+## Publicación
+
+Se incorporó un workflow de GitHub Pages. Para activarlo, configurar GitHub Pages en Settings → Pages y seleccionar **GitHub Actions** como fuente de publicación.
