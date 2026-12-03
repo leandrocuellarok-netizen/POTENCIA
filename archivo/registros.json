@@ -1,6 +1,6 @@
 {
   "updatedAt": "2026-12-03",
-  "count": 74,
+  "count": 75,
   "records": [
     {
       "id": 122,
@@ -51,6 +51,16 @@
       "summary": "Entrevista sobre la conducta presidencial, las promesas de campaña, las denuncias de corrupción que involucran a funcionarios y la necesidad de una alternativa republicana.",
       "url": "https://www.andigital.com.ar/nota/144541/talerico-fulmino-a-milei-esta-desbordado-es-agresivo-y-hace-un-show-para-un-publico-muy-afin/",
       "type": "Entrevista"
+    },
+    {
+      "id": 203,
+      "date": "2026-10-26",
+      "outlet": "Cadena Heat / Cadena 3",
+      "title": "María Eugenia Talerico cuestionó el sobreseimiento de Milei en la causa Libra: “Es un escándalo”",
+      "category": "Actualidad y novedades",
+      "summary": "Entrevista en Juntos Rosario sobre el sobreseimiento en la causa Libra, el papel de la Justicia y los controles institucionales. Las críticas y acusaciones se atribuyen a Talerico.",
+      "url": "https://www.cadenaheat.com/noticia/juntos-rosario/maria-eugenia-talerico-cuestiono-el-sobreseimiento-de-milei-en-la-causa-libra-es-un-escandalo_607138",
+      "type": "Entrevista radial"
     },
     {
       "id": 55,
