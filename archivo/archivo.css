@@ -90,3 +90,22 @@ body{font-family:'DM Sans',Arial,sans-serif;color:var(--a-ink);background:#fff}
  .latest-grid{grid-template-columns:1fr}
  .latest-card h3{font-size:22px}
 }
+
+
+/* Refinamiento de dirección de arte: navegación y consistencia institucional */
+.header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.94);backdrop-filter:blur(14px);box-shadow:0 4px 20px rgba(20,20,20,.035)}
+.header-inner{min-height:82px}
+.head-right nav{display:flex;align-items:center;gap:8px}
+.head-right nav a{padding:11px 14px;border:1px solid transparent;transition:all .18s ease}
+.head-right nav a:hover,.head-right nav a[aria-current=page]{border-color:var(--a-red);color:var(--a-red);background:#fffafa}
+.brand-secondary img{max-height:66px;width:auto;object-fit:contain}
+.archive-hero{position:relative;overflow:hidden}
+.archive-hero:after{content:"";display:block;width:82px;height:4px;margin-top:36px;background:var(--a-red)}
+.archive-fact{transition:background .18s ease}
+.archive-fact:hover{background:var(--a-paper)}
+.latest-card{border-color:var(--a-red);border-top:3px solid var(--a-red)}
+.latest-card .archive-card-bottom a{display:inline-flex;padding:9px 11px;border:1px solid var(--a-red)}
+.latest-card .archive-card-bottom a:hover{background:var(--a-red);color:#fff;text-decoration:none}
+.archive-year-section{scroll-margin-top:110px}
+.archive-section-head{padding-top:8px}
+@media(max-width:760px){.header-inner{min-height:68px}.head-right nav{gap:4px}.head-right nav a{padding:9px 8px;font-size:9px}.brand-secondary img{max-height:52px}.archive-hero:after{margin-top:26px}}
