@@ -1,17 +1,7 @@
 {
   "updatedAt": "2026-12-03",
-  "count": 43,
+  "count": 42,
   "records": [
-    {
-      "id": 1,
-      "date": "2015-12-17",
-      "outlet": "Boletín Oficial de la República Argentina",
-      "title": "Designación de autoridades de la Unidad de Información Financiera",
-      "category": "Antecedentes y carrera",
-      "summary": "El aviso oficial publica los antecedentes profesionales presentados para la selección de autoridades de la UIF. Incluye el perfil de María Eugenia Talerico antes de asumir la vicepresidencia.",
-      "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/138396/20151217",
-      "type": "Documento oficial"
-    },
     {
       "id": 2,
       "date": "2016-01-26",
