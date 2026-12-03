@@ -78,3 +78,9 @@
 .footer-press a{color:#fff;font-size:13px;font-weight:700;text-decoration:none;letter-spacing:.04em}
 .footer-press a:hover{color:#e9b8bf;text-decoration:underline;text-underline-offset:4px}
 @media(max-width:700px){.footer-press{justify-content:space-between}}
+
+/* Separadores rojos visibles entre bloques principales de portada */
+#contenido>.institutional-divider{margin-top:0;margin-bottom:0;padding-block:8px}
+#contenido>.institutional-divider:before,#contenido>.institutional-divider:after{height:2px;background:linear-gradient(90deg,transparent,#a7192c 65%,#a7192c)}
+#contenido>.institutional-divider:after{background:linear-gradient(90deg,#a7192c,#a7192c 35%,transparent)}
+#contenido>.institutional-divider span{width:9px;height:9px;border:1.5px solid #a7192c}
