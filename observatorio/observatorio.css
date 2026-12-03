@@ -39,3 +39,22 @@ body{background:#fff;color:var(--obs-ink);font-family:'DM Sans',Arial,sans-serif
 .obs-sources a{color:var(--obs-red);font-size:10px;font-weight:700;text-decoration:none}
 @media(max-width:760px){.obs-wrap{width:calc(100% - 38px)}.obs-hero{padding:50px 0 34px}.obs-hero h1{font-size:clamp(55px,14vw,80px)}.obs-deck{font-size:14px}.obs-intro{grid-template-columns:1fr;gap:15px;padding:32px 0 22px}.obs-intro h2{font-size:32px}.obs-filters{grid-template-columns:1fr 1fr}.obs-filters label:first-child{grid-column:1/-1}.obs-filters button{width:100%}.obs-grid{grid-template-columns:1fr}.obs-card{min-height:0;padding:20px}.obs-card h3{font-size:23px}.obs-principles{grid-template-columns:1fr;gap:13px;padding:23px}.obs-principles .obs-kicker{grid-column:auto}.obs-principles h2{font-size:27px}.obs-sources{flex-direction:column;gap:10px}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{transition:none!important}}
+
+
+/* Refinamiento de dirección de arte: navegación, ritmo y lectura editorial */
+.header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.94);backdrop-filter:blur(14px);box-shadow:0 4px 20px rgba(20,20,20,.035)}
+.header-inner{min-height:82px}
+.head-right nav{display:flex;align-items:center;gap:8px}
+.head-right nav a{padding:11px 14px;border:1px solid transparent;transition:all .18s ease}
+.head-right nav a:hover,.head-right nav a[aria-current=page]{border-color:var(--obs-red);color:var(--obs-red);background:#fffafa}
+.brand-secondary img{max-height:66px;width:auto;object-fit:contain}
+.obs-hero{position:relative;overflow:hidden}
+.obs-hero:after{content:"";display:block;width:82px;height:4px;margin-top:36px;background:var(--obs-red)}
+.obs-meta span{padding:7px 10px;border:1px solid var(--obs-line);background:#fff}
+.obs-card{box-shadow:0 3px 14px rgba(20,20,20,.025)}
+.obs-card h3{max-width:27ch}
+.obs-card-foot a{display:inline-flex;align-items:center;gap:7px;padding:10px 12px;border:1px solid var(--obs-red);transition:background .18s,color .18s}
+.obs-card-foot a:hover{background:var(--obs-red);color:#fff;text-decoration:none}
+.obs-sources a{padding:10px 12px;border:1px solid var(--obs-line);transition:border-color .18s,color .18s}
+.obs-sources a:hover{border-color:var(--obs-red);color:var(--obs-red)}
+@media(max-width:760px){.header-inner{min-height:68px}.head-right nav{gap:4px}.head-right nav a{padding:9px 8px;font-size:9px}.brand-secondary img{max-height:52px}.obs-meta{gap:7px}.obs-meta span{font-size:8px}.obs-hero:after{margin-top:26px}}
