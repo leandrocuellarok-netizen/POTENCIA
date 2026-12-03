@@ -71,3 +71,10 @@
 .hero{background:linear-gradient(115deg,#fff 0%,#fff 72%,#fbf8f8 100%)}
 .hero-baseline{border-top:1px solid #a7192c55}
 @media(max-width:700px){#contenido>.section:not(.archive-section){padding-top:54px;padding-bottom:54px}.hero-copy{padding-left:18px}}
+
+/* Contacto de prensa en el cierre institucional */
+.footer-press{display:flex;align-items:center;justify-content:flex-end;gap:18px;padding-top:18px;padding-bottom:18px;border-top:1px solid #6b343d}
+.footer-press span{color:#d6aab0;font-size:10px;font-weight:800;letter-spacing:.2em}
+.footer-press a{color:#fff;font-size:13px;font-weight:700;text-decoration:none;letter-spacing:.04em}
+.footer-press a:hover{color:#e9b8bf;text-decoration:underline;text-underline-offset:4px}
+@media(max-width:700px){.footer-press{justify-content:space-between}}
