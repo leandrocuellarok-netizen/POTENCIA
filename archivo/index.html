@@ -20,24 +20,29 @@
 <section class="archive-hero">
 <p class="archive-kicker">Archivo documental · Trayectoria pública</p>
 <h1 class="archive-title">REPOSITORIO<br><span>TALERICO</span></h1>
-<p class="archive-deck">Notas periodísticas, entrevistas y documentos públicos ordenados desde su designación como vicepresidenta de la Unidad de Información Financiera, en enero de 2016. Un archivo para consultar fuentes originales, seguir temas y reconstruir cada etapa.</p>
+<p class="archive-deck">Notas periodísticas, entrevistas y documentos públicos ordenados desde su designación como vicepresidenta de la Unidad de Información Financiera, el 26 de enero de 2016. Un archivo para consultar fuentes originales, seguir temas y reconstruir cada etapa.</p>
 <div class="archive-facts" aria-label="Datos del repositorio">
 <div class="archive-fact"><strong id="total-records">—</strong><span>Registros disponibles</span></div>
 <div class="archive-fact"><strong>2016–2026</strong><span>Período documentado</span></div>
 <div class="archive-fact"><strong id="total-years">—</strong><span>Años con publicaciones</span></div>
 </div>
 </section>
-<section aria-label="Herramientas de búsqueda">
+<section class="archive-control" aria-label="Herramientas de búsqueda">
 <div class="archive-tools">
-<input id="archive-search" type="search" placeholder="Buscar notas, temas o medios..." aria-label="Buscar en todo el repositorio" autocomplete="off">
-<select id="archive-year" aria-label="Filtrar por año"><option value="">Todos los años</option></select>
-<select id="archive-category" aria-label="Filtrar por tema"><option value="">Todos los temas</option></select>
+<label class="search-field"><span>BUSCAR EN TODO EL ARCHIVO</span><input id="archive-search" type="search" placeholder="Nombre, tema, medio o palabra clave…" aria-label="Buscar en todo el repositorio" autocomplete="off"></label>
+<label class="filter-field"><span>AÑO</span><select id="archive-year" aria-label="Filtrar por año"><option value="">Todos</option></select></label>
+<label class="filter-field"><span>TEMA</span><select id="archive-category" aria-label="Filtrar por tema"><option value="">Todos</option></select></label>
 </div>
+<div class="archive-status"><span id="archive-count" aria-live="polite">Cargando publicaciones…</span><button id="clear-filters" type="button">Limpiar filtros ↺</button></div>
 </section>
-<section class="archive-results" aria-label="Publicaciones">
-<div class="archive-status"><span id="archive-count" aria-live="polite">Cargando publicaciones…</span><span>Orden: más recientes primero</span></div>
-<div id="archive-list" aria-live="polite"></div>
-<div class="archive-method"><strong>Criterio editorial.</strong> Cada ficha identifica el medio, la fecha, el tema y el tipo de material, y enlaza a la fuente original. Las opiniones, denuncias y acusaciones se atribuyen a quien las formula; no se presentan como hechos probados. El archivo comienza en 2016, año de la designación de Talerico en la UIF. Los años sin registros cargados no se completan con contenido supuesto.</div>
+<section class="latest-section" aria-labelledby="latest-title">
+<div class="archive-section-head"><div><p class="archive-kicker">Selección cronológica</p><h2 id="latest-title">Últimas publicaciones</h2></div><p>Las 10 más recientes</p></div>
+<div id="latest-list" class="latest-grid"></div>
+</section>
+<section class="archive-results" aria-labelledby="archive-all-title">
+<div class="archive-section-head archive-all-heading"><div><p class="archive-kicker">Consulta histórica</p><h2 id="archive-all-title">Archivo por año</h2></div><p>Desde la designación en la UIF · 2016</p></div>
+<div id="archive-list"></div>
+<div class="archive-method"><strong>Nota metodológica.</strong> Cada ficha identifica el medio, la fecha, el tema y el tipo de material, y enlaza a la fuente original. Las opiniones, denuncias y acusaciones se atribuyen a quien las formula; no se presentan como hechos probados. El período comienza con la designación de Talerico como vicepresidenta de la UIF en enero de 2016. Los años sin registros cargados se identifican expresamente: no se completan con contenido supuesto.</div>
 </section>
 </div>
 </main>
@@ -48,63 +53,43 @@
 <div class="wrap footer-bottom"><span>© <span id="year">2026</span> POTENCIA</span><span>Repositorio documental</span></div></footer>
 <script>
 (async function(){
- const list=document.getElementById('archive-list');
- const search=document.getElementById('archive-search');
- const yearSelect=document.getElementById('archive-year');
- const categorySelect=document.getElementById('archive-category');
- const count=document.getElementById('archive-count');
+ const $=id=>document.getElementById(id);
+ const list=$('archive-list'),latest=$('latest-list'),search=$('archive-search'),yearSelect=$('archive-year'),categorySelect=$('archive-category'),count=$('archive-count');
  const esc=value=>String(value??'').replace(/[&<>"']/g,char=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[char]));
  const yearOf=date=>String(date||'').slice(0,4);
  const dateLabel=value=>{
-   if(/^\\d{4}$/.test(value)) return value;
-   const d=new Date(value+'T12:00:00');
-   return Number.isNaN(d.getTime())?value:d.toLocaleDateString('es-AR',{day:'2-digit',month:'short',year:'numeric'});
+   if(/^\d{4}$/.test(String(value)))return String(value);
+   const d=new Date(String(value)+'T12:00:00');
+   return Number.isNaN(d.getTime())?String(value):d.toLocaleDateString('es-AR',{day:'2-digit',month:'long',year:'numeric'});
  };
- const safeUrl=value=>{
-   try{const u=new URL(value);return ['https:','http:'].includes(u.protocol)?u.href:'#';}
-   catch{return '#';}
- };
- function card(record){
-   return '<article class="archive-card">'+
-    '<div class="archive-card-top"><span>'+esc(dateLabel(record.date))+'</span><span class="category">'+esc(record.category)+'</span></div>'+
-    '<h3>'+esc(record.title)+'</h3><p>'+esc(record.summary)+'</p>'+
-    '<div class="archive-card-bottom"><span class="archive-source">'+esc(record.outlet)+' · '+esc(record.type)+'</span>'+
-    '<a href="'+esc(safeUrl(record.url))+'" target="_blank" rel="noopener noreferrer">Fuente original ↗</a></div></article>';
- }
+ const safeUrl=value=>{try{const u=new URL(value);return ['https:','http:'].includes(u.protocol)?u.href:'#';}catch{return '#';}};
+ const card=(r,featured=false)=>'<article class="archive-card'+(featured?' latest-card':'')+'"><div class="archive-card-top"><span>'+esc(dateLabel(r.date))+'</span><span class="category">'+esc(r.category)+'</span></div><h3>'+esc(r.title)+'</h3><p>'+esc(r.summary)+'</p><div class="archive-card-bottom"><span class="archive-source">'+esc(r.outlet)+' · '+esc(r.type)+'</span><a href="'+esc(safeUrl(r.url))+'" target="_blank" rel="noopener noreferrer">Leer fuente ↗</a></div></article>';
  function render(records){
-   const q=search.value.trim().toLocaleLowerCase('es-AR');
-   const chosenYear=yearSelect.value;
-   const chosenCategory=categorySelect.value;
-   const filtered=records.filter(r=>
-     (!chosenYear||yearOf(r.date)===chosenYear)&&
-     (!chosenCategory||r.category===chosenCategory)&&
-     (!q||[r.title,r.outlet,r.summary,r.category,r.type,r.date].join(' ').toLocaleLowerCase('es-AR').includes(q))
-   );
-   count.innerHTML='<strong>'+filtered.length+'</strong> resultados · '+records.length+' publicaciones en el archivo';
-   if(!filtered.length){list.innerHTML='<div class="archive-empty">No encontramos publicaciones con esos criterios. Probá otra palabra, año o tema.</div>';return;}
-   const years=[...new Set(filtered.map(r=>yearOf(r.date)))].sort((a,b)=>Number(b)-Number(a));
+   const q=search.value.trim().toLocaleLowerCase('es-AR'),selectedYear=yearSelect.value,selectedCategory=categorySelect.value;
+   const filtered=records.filter(r=>(!selectedYear||yearOf(r.date)===selectedYear)&&(!selectedCategory||r.category===selectedCategory)&&(!q||[r.title,r.outlet,r.summary,r.category,r.type,r.date].join(' ').toLocaleLowerCase('es-AR').includes(q)));
+   count.innerHTML='<strong>'+filtered.length+'</strong> publicaciones encontradas';
+   const latestItems=filtered.slice(0,10);
+   latest.innerHTML=latestItems.length?latestItems.map(r=>card(r,true)).join(''):'<div class="archive-empty">No hay publicaciones que coincidan con la búsqueda.</div>';
+   const years=Array.from({length:11},(_,i)=>String(2026-i));
    list.innerHTML=years.map(y=>{
      const items=filtered.filter(r=>yearOf(r.date)===y);
-     return '<section class="archive-section" aria-labelledby="year-'+esc(y)+'"><div class="archive-section-head"><h2 id="year-'+esc(y)+'"><span>'+esc(y)+'</span> · Archivo anual</h2><p>'+items.length+' '+(items.length===1?'publicación':'publicaciones')+'</p></div><div class="archive-grid">'+items.map(card).join('')+'</div></section>';
+     return '<section class="archive-year-section"><div class="archive-section-head"><h3><span>'+y+'</span></h3><p>'+items.length+' '+(items.length===1?'registro':'registros')+'</p></div>'+(items.length?'<div class="archive-grid">'+items.map(r=>card(r)).join('')+'</div>':'<p class="year-empty">Todavía no hay publicaciones incorporadas para este año.</p>')+'</section>';
    }).join('');
  }
  try{
-   const response=await fetch(new URL('registros.json',window.location.href),{cache:'no-cache'});
+   const response=await fetch(new URL('registros.json',window.location.href),{cache:'no-store'});
    if(!response.ok)throw new Error('HTTP '+response.status);
    const data=await response.json();
-   if(!Array.isArray(data.records))throw new Error('Formato de archivo inválido');
+   if(!Array.isArray(data.records))throw new Error('Índice inválido');
    const records=data.records.filter(r=>/^2016/.test(String(r.date))&&r.title&&r.url&&r.outlet).sort((a,b)=>String(b.date).localeCompare(String(a.date)));
-   document.getElementById('total-records').textContent=records.length;
-   const years=[...new Set(records.map(r=>yearOf(r.date)))].sort((a,b)=>Number(b)-Number(a));
-   document.getElementById('total-years').textContent=years.length;
-   years.forEach(y=>{const option=document.createElement('option');option.value=y;option.textContent=y;yearSelect.appendChild(option);});
-   [...new Set(records.map(r=>r.category).filter(Boolean))].sort((a,b)=>a.localeCompare(b,'es')).forEach(cat=>{const option=document.createElement('option');option.value=cat;option.textContent=cat;categorySelect.appendChild(option);});
-   [search,yearSelect,categorySelect].forEach(control=>control.addEventListener(control===search?'input':'change',()=>render(records)));
+   $('total-records').textContent=records.length;
+   $('total-years').textContent=new Set(records.map(r=>yearOf(r.date))).size;
+   [...new Set(records.map(r=>yearOf(r.date)))].sort((a,b)=>Number(b)-Number(a)).forEach(y=>{const o=document.createElement('option');o.value=y;o.textContent=y;yearSelect.appendChild(o);});
+   [...new Set(records.map(r=>r.category).filter(Boolean))].sort((a,b)=>a.localeCompare(b,'es')).forEach(c=>{const o=document.createElement('option');o.value=c;o.textContent=c;categorySelect.appendChild(o);});
+   [search,yearSelect,categorySelect].forEach(el=>el.addEventListener(el===search?'input':'change',()=>render(records)));
+   $('clear-filters').addEventListener('click',()=>{search.value='';yearSelect.value='';categorySelect.value='';render(records);search.focus();});
    render(records);
- }catch(error){
-   count.textContent='No se pudo cargar el repositorio.';
-   list.innerHTML='<div class="archive-empty">El índice documental no está disponible. Actualizá la página en unos instantes. Si el problema continúa, revisá el archivo registros.json del repositorio.</div>';
- }
+ }catch(error){count.textContent='No se pudo cargar el repositorio.';latest.innerHTML='<div class="archive-empty">No se pudo cargar el índice documental.</div>';list.innerHTML='<div class="archive-empty">El archivo de publicaciones no está disponible. Revisá registros.json y volvé a intentar.</div>';}
 })();
 </script>
 <script src="../script.js" defer></script>
