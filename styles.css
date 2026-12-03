@@ -135,3 +135,10 @@ nav a{font-size:12px;letter-spacing:.09em;text-transform:uppercase;font-weight:7
 .hero-name h1{margin-bottom:0}
 .hero-portrait{display:block;width:100%;height:340px;max-height:34vw;object-fit:cover;object-position:center 25%;border:4px solid #c90000;padding:5px;background:#fff}
 @media(max-width:700px){.hero-identity{grid-template-columns:minmax(0,1fr) minmax(112px,36%);gap:14px}.hero-portrait{height:210px;max-height:none;border-width:3px;padding:3px}.hero-name h1{font-size:clamp(48px,12vw,72px)}}
+
+
+/* Portada: retrato principal con mayor presencia */
+.hero-identity{min-height:440px}
+.hero-identity img.hero-portrait{width:285px;height:285px;object-fit:contain}
+@media(max-width:900px){.hero-identity img.hero-portrait{width:255px;height:255px}}
+@media(max-width:700px){.hero-identity{min-height:320px}.hero-identity img.hero-portrait{width:225px;height:225px}}
