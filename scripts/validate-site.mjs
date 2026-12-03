@@ -38,7 +38,7 @@ for (const file of htmlFiles) {
   const relative = path.relative(root, file).split(path.sep).join('/');
   const html = fs.readFileSync(file, 'utf8');
   const ids = new Set();
-  for (const match of html.matchAll(/\\bid\\s*=\\s*(["'])(.*?)\\1/gi)) {
+  for (const match of html.matchAll(/\bid\s*=\s*(["'])(.*?)\1/gi)) {
     if (ids.has(match[2])) errors.push(relative + ': ID duplicado: ' + match[2]);
     ids.add(match[2]);
   }
@@ -75,10 +75,10 @@ function resolveLocal(fromFile, raw) {
 }
 
 for (const [file, doc] of documents) {
-  for (const match of doc.html.matchAll(/\\b(?:href|src)\\s*=\\s*(["'])(.*?)\\1/gi)) {
+  for (const match of doc.html.matchAll(/\b(?:href|src)\s*=\s*(["'])(.*?)\1/gi)) {
     const raw = match[2].trim();
-    if (!raw || raw.startsWith('data:') || raw.startsWith('blob:') || /^(?:[a-z][a-z\\d+.-]*:|\\/\\/)/i.test(raw)) {
-      if (/^https?:\\/\\//i.test(raw)) checkedExternal++;
+    if (!raw || raw.startsWith('data:') || raw.startsWith('blob:') || /^(?:[a-z][a-z\d+.-]*:|\/\/)/i.test(raw)) {
+      if (/^https?:\/\//i.test(raw)) checkedExternal++;
       continue;
     }
     const target = resolveLocal(file, raw);
@@ -95,15 +95,15 @@ for (const [file, doc] of documents) {
     }
   }
 
-  for (const match of doc.html.matchAll(/<a\\b[^>]*\\btarget\\s*=\\s*(["'])_blank\\1[^>]*>/gi)) {
-    const rel = match[0].match(/\\brel\\s*=\\s*(["'])(.*?)\\1/i)?.[2]?.toLowerCase().split(/\\s+/) ?? [];
+  for (const match of doc.html.matchAll(/<a\b[^>]*\btarget\s*=\s*(["'])_blank\1[^>]*>/gi)) {
+    const rel = match[0].match(/\brel\s*=\s*(["'])(.*?)\1/i)?.[2]?.toLowerCase().split(/\s+/) ?? [];
     if (!rel.includes('noopener') || !rel.includes('noreferrer')) errors.push(file + ': enlace target=_blank sin rel seguro');
   }
-  for (const match of doc.html.matchAll(/<img\\b[^>]*>/gi)) {
-    if (!/\\balt\\s*=\\s*(["']).*?\\1/i.test(match[0])) errors.push(file + ': imagen sin atributo alt');
+  for (const match of doc.html.matchAll(/<img\b[^>]*>/gi)) {
+    if (!/\balt\s*=\s*(["']).*?\1/i.test(match[0])) errors.push(file + ': imagen sin atributo alt');
   }
-  for (const match of doc.html.matchAll(/<iframe\\b[^>]*>/gi)) {
-    if (!/\\btitle\\s*=\\s*(["']).+?\\1/i.test(match[0])) errors.push(file + ': iframe sin título accesible');
+  for (const match of doc.html.matchAll(/<iframe\b[^>]*>/gi)) {
+    if (!/\btitle\s*=\s*(["']).+?\1/i.test(match[0])) errors.push(file + ': iframe sin título accesible');
   }
 }
 
