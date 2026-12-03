@@ -53,3 +53,21 @@
   .head-right{width:auto;margin:0}
   .brand-secondary{right:0}
 }
+
+/* Separadores institucionales de portada */
+.institutional-divider{display:flex;align-items:center;gap:18px;padding:0 0 0;margin:0 auto}
+.institutional-divider:before,.institutional-divider:after{content:"";height:1px;flex:1;background:linear-gradient(90deg,transparent,#a7192c55)}
+.institutional-divider:after{background:linear-gradient(90deg,#a7192c55,transparent)}
+.institutional-divider span{display:block;width:8px;height:8px;flex:none;border:1px solid var(--wine);transform:rotate(45deg);background:#fff}
+#contenido>.institutional-divider{margin-top:4px;margin-bottom:4px}
+#contenido>.institutional-divider.wrap{width:min(var(--width),calc(100% - 64px))}
+#contenido>.section{position:relative}
+#contenido>.section:not(.archive-section){padding-top:78px;padding-bottom:78px}
+#contenido>.section[aria-label="Declaraciones recientes"]{padding-top:54px}
+.quote{border-top:2px solid var(--wine);box-shadow:0 12px 34px #211d2008}
+.archive-section .video{border-top:3px solid var(--wine);box-shadow:0 16px 40px #211d2012}
+.hero-copy{position:relative;padding-left:28px}
+.hero-copy:before{content:"";position:absolute;left:0;top:4px;bottom:5px;width:2px;background:linear-gradient(180deg,var(--wine),#a7192c12)}
+.hero{background:linear-gradient(115deg,#fff 0%,#fff 72%,#fbf8f8 100%)}
+.hero-baseline{border-top:1px solid #a7192c55}
+@media(max-width:700px){#contenido>.section:not(.archive-section){padding-top:54px;padding-bottom:54px}.hero-copy{padding-left:18px}}
