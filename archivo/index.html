@@ -8,7 +8,7 @@
 .archive-stat span{display:block;margin-top:6px;color:#777;font-size:9px;font-weight:800;letter-spacing:.1em;text-transform:uppercase}
 .archive-controls{display:grid;grid-template-columns:minmax(220px,1fr) minmax(190px,280px);gap:12px;margin:24px 0 30px}
 .archive-controls input,.archive-controls select{width:100%;min-height:46px;padding:0 14px;border:1px solid var(--line);background:#fff;color:var(--ink);font:12px var(--sans)}
-.archive-list{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.archive-list{display:grid;grid-template-columns:1fr 1fr;gap:14px;content-visibility:auto;contain-intrinsic-size:1200px}
 .archive-item{padding:22px 23px;background:var(--soft);border:1px solid #f0ebea;display:flex;flex-direction:column;min-height:210px}
 .archive-meta{display:flex;justify-content:space-between;gap:12px;color:#777;font-size:9px;font-weight:800;letter-spacing:.08em;text-transform:uppercase}
 .archive-meta span:last-child{color:var(--wine);text-align:right}
@@ -31,7 +31,7 @@
 </section>
 <section class="section wrap"><div class="section-heading"><div><p class="eyebrow">Índice cronológico</p><h2>Una trayectoria, <span>documentada.</span></h2></div><p class="section-intro">Buscá por título, medio o tema. También podés filtrar por categoría.</p></div>
 <div class="archive-controls"><input id="archive-search" type="search" placeholder="Buscar en el repositorio..." aria-label="Buscar en el repositorio"><select id="archive-category" aria-label="Filtrar por categoría"><option value="">Todas las categorías</option><option>Antecedentes y carrera</option><option>UIF y actividad institucional</option><option>Anticorrupción y transparencia</option><option>Actividad política</option><option>Entrevistas y apariciones</option><option>Actualidad y novedades</option><option>POTENCIA y comunicaciones</option></select></div>
-<p class="archive-count" id="archive-count">Cargando registros...</p><div class="archive-list" id="archive-list" aria-live="polite"></div>
+<p class="archive-count" id="archive-count" aria-live="polite">Preparando el índice documental…</p><div class="archive-list" id="archive-list" aria-live="polite"></div>
 <div class="archive-note"><strong>Criterio documental:</strong> los registros reproducen el contenido y la perspectiva de cada fuente. Las denuncias, acusaciones y opiniones se identifican como tales y no se presentan como hechos judicialmente probados. Se excluyeron duplicaciones evidentes; cuando una fecha precisa no pudo corroborarse se indicó esa limitación en la ficha.</div>
 </section></main>
 <footer class="footer"><div class="wrap footer-grid"><div><p class="footer-label">Canales oficiales</p><a href="https://x.com/eugetale" target="_blank" rel="noopener noreferrer">X · María Eugenia Talerico</a><a href="https://x.com/PotenciaBA" target="_blank" rel="noopener noreferrer">X · POTENCIA</a></div><div><p>Provincia de Buenos Aires</p></div></div><div class="wrap footer-press"><span>PRENSA</span><a href="https://wa.me/591130538404" target="_blank" rel="noopener noreferrer">+591 130 538 404</a></div><div class="wrap footer-bottom"><span>© <span id="year">2026</span> POTENCIA</span><span>Provincia de Buenos Aires</span></div></footer>
@@ -46,6 +46,12 @@ function dateLabel(value){if(/^\\d{4}$/.test(value))return value;const d=new Dat
  count.textContent=filtered.length+" de "+records.length+" registros";
  list.innerHTML=filtered.length?filtered.map(r=>'<article class="archive-item"><div class="archive-meta"><span>'+dateLabel(r.date)+'</span><span>'+esc(r.category)+'</span></div><h3>'+esc(r.title)+'</h3><p>'+esc(r.summary)+'</p><div class="archive-bottom"><span class="archive-type">'+esc(r.outlet)+' · '+esc(r.type)+'</span><a data-link="'+esc(r.url)+'" target="_blank" rel="noopener noreferrer">Fuente original ↗</a></div></article>').join(""):'<p>No hay registros que coincidan con la búsqueda.</p>';list.querySelectorAll('[data-link]').forEach(a=>a.href=a.dataset.link);
 }
-try{const res=await fetch("registros.json",{cache:"no-store"});if(!res.ok)throw new Error("No se pudo cargar el archivo");const data=await res.json();records=(data.records||[]).sort((a,b)=>b.date.localeCompare(a.date));render();search.addEventListener("input",render);category.addEventListener("change",render);}catch(e){count.textContent="No se pudieron cargar los registros.";list.textContent="El archivo documental no está disponible en este momento.";}
+try{const res=await fetch("registros.json",{cache:"force-cache"});
+if(!res.ok)throw new Error("No se pudo cargar el archivo");
+const data=await res.json();
+records=(data.records||[]).sort((a,b)=>b.date.localeCompare(a.date));
+render();
+search.addEventListener("input",render);
+category.addEventListener("change",render);}catch(e){count.textContent="No se pudieron cargar los registros.";list.textContent="El archivo documental no está disponible en este momento.";}
 })();
 </script><script src="../script.js" defer></script></body></html>
