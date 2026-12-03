@@ -62,7 +62,7 @@
   for (const [key, section] of [["republica","feed-republica"],["sin-republica","feed-sin-republica"]]) {
    const target = document.getElementById(section);
    const items = (data.items || []).filter(x => x.section === key).slice(0,8);
-   target.innerHTML = items.length ? items.map(x => '<article class="radar-item"><div class="radar-meta"><span>'+safe(x.source)+'</span><span>'+new Date(x.publishedAt).toLocaleDateString("es-AR")+'</span></div><h3>'+safe(x.title)+'</h3><p>'+safe(x.summary)+'</p><span class="status">'+safe(x.status)+'</span><p><a href="'+safe(x.url)+'" target="_blank" rel="noopener noreferrer">Abrir medio ↗</a></p></article>').join("") : '<p class="radar-live">Sin novedades nuevas detectadas en las fuentes consultadas.</p>';
+   target.innerHTML = items.length ? items.map(x => '<article class="radar-item"><div class="radar-meta"><span>'+safe(x.source)+'</span><span>'+new Date(x.publishedAt).toLocaleDateString("es-AR")+'</span></div><h3>'+safe(x.title)+'</h3><p>'+safe(x.summary)+'</p><span class="status">'+safe(x.status)+'</span><p><a data-link="'+safe(x.url)+'" target="_blank" rel="noopener noreferrer">Abrir medio ↗</a></p></article>').join("") : '<p class="radar-live">Sin novedades nuevas detectadas en las fuentes consultadas.</p>'; target.querySelectorAll('[data-link]').forEach(a=>a.href=a.dataset.link);
   }
   document.getElementById("feed-updated").textContent = data.updatedAt ? "Última consulta automatizada: " + new Date(data.updatedAt).toLocaleString("es-AR") : "El primer barrido automático se ejecutará según la programación de GitHub Actions.";
  } catch(e) {
