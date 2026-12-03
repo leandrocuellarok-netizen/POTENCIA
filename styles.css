@@ -142,3 +142,18 @@ nav a{font-size:12px;letter-spacing:.09em;text-transform:uppercase;font-weight:7
 .hero-identity img.hero-portrait{width:285px;height:285px;object-fit:contain}
 @media(max-width:900px){.hero-identity img.hero-portrait{width:255px;height:255px}}
 @media(max-width:700px){.hero-identity{min-height:320px}.hero-identity img.hero-portrait{width:225px;height:225px}}
+
+
+/* Portada: titular principal y declaraciones como tema secundario */
+.hero-identity{align-items:flex-start}
+.hero-name{max-width:760px}
+.hero-name h1{max-width:760px;font-size:clamp(58px,7.3vw,100px);line-height:.9;text-wrap:balance}
+.hero-name h1 span{display:inline;color:var(--wine)}
+.featured-quote-aside{align-self:center;max-width:370px;margin:34px 0 34px 30px;padding:26px 26px 24px;border-top:4px solid var(--wine);border-bottom:1px solid #bbb;background:#f7f7f7;color:#222}
+.featured-quote-aside .eyebrow{font-size:10px;letter-spacing:.17em;margin:0 0 18px}
+.featured-quote-aside blockquote{font:600 24px/1.18 var(--serif);margin:0 0 16px}
+.featured-quote-aside>p:not(.eyebrow){font:400 14px/1.55 var(--sans);margin:10px 0;color:#333}
+.featured-quote-source{display:flex;justify-content:space-between;gap:12px;align-items:center;border-top:1px solid #ccc;padding-top:14px;margin-top:18px;font:600 10px/1.4 var(--sans);letter-spacing:.04em;text-transform:uppercase}
+.featured-quote-source a{color:var(--wine);text-decoration:none}
+@media(max-width:900px){.featured-quote-aside{max-width:none;margin:10px 0 40px;padding:22px}.hero-name h1{font-size:clamp(54px,10vw,82px)}}
+@media(max-width:700px){.hero-name h1{font-size:clamp(48px,12vw,68px)}.featured-quote-aside blockquote{font-size:22px}}
