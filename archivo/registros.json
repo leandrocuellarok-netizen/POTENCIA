@@ -1,0 +1,576 @@
+{
+  "updatedAt": "2026-12-03",
+  "count": 57,
+  "records": [
+    {
+      "id": 1,
+      "date": "2015-12-17",
+      "outlet": "Boletín Oficial de la República Argentina",
+      "title": "Designación de autoridades de la Unidad de Información Financiera",
+      "category": "Antecedentes y carrera",
+      "summary": "El aviso oficial publica los antecedentes profesionales presentados para la selección de autoridades de la UIF. Incluye el perfil de María Eugenia Talerico antes de asumir la vicepresidencia.",
+      "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/138396/20151217",
+      "type": "Documento oficial"
+    },
+    {
+      "id": 2,
+      "date": "2016-01-26",
+      "outlet": "Letra P",
+      "title": "Macri designó a abogados del FMI y HSBC para investigar el lavado",
+      "category": "Antecedentes y carrera",
+      "summary": "Cobertura de la designación de Mariano Federici y María Eugenia Talerico al frente de la UIF, con foco en sus antecedentes profesionales y posibles conflictos de intereses planteados en el debate público.",
+      "url": "https://www.letrap.com.ar/nota/2016-1-26-macri-designo-a-abogados-del-fmi-y-hsbc-para-investigar-el-lavado-de-dinero",
+      "type": "Nota periodística"
+    },
+    {
+      "id": 3,
+      "date": "2016-01-15",
+      "outlet": "Oficina Anticorrupción",
+      "title": "Informe semestral 2016: evaluación de la postulación de María Eugenia Talerico",
+      "category": "Antecedentes y carrera",
+      "summary": "El informe registra el análisis preventivo de la OA sobre su postulación a la vicepresidencia de la UIF y las recomendaciones de abstención y excusación derivadas de su actividad profesional previa.",
+      "url": "https://www.argentina.gob.ar/sites/default/files/informe_semestral_oa_2016_0.pdf#page=35",
+      "type": "Informe institucional"
+    },
+    {
+      "id": 4,
+      "date": "2016-09-01",
+      "outlet": "Unidad de Información Financiera",
+      "title": "Informe de gestión 2016",
+      "category": "UIF y actividad institucional",
+      "summary": "El informe de gestión identifica a Talerico como vicepresidenta de la UIF y describe la reorganización institucional, el trabajo preventivo y las áreas operativas durante el primer año de gestión.",
+      "url": "https://www.argentina.gob.ar/sites/default/files/2016/09/informe_de_gestion_2016_ultima_version_on_line_3_0_0.pdf#page=14",
+      "type": "Informe institucional"
+    },
+    {
+      "id": 5,
+      "date": "2016-11-30",
+      "outlet": "Argentina.gob.ar / Oficina Anticorrupción",
+      "title": "Denunciamos sobreprecios de 2600% en la UIF en 2013",
+      "category": "UIF y actividad institucional",
+      "summary": "La OA informó una denuncia por presuntas irregularidades en obras contratadas por la UIF antes de la gestión de Federici y Talerico. La publicación señala que las nuevas autoridades impulsaron la presentación; se trata de una denuncia, no de una condena.",
+      "url": "https://www.argentina.gob.ar/noticias/denunciamos-sobreprecios-de-2600-en-la-uif-en-2013",
+      "type": "Comunicado oficial"
+    },
+    {
+      "id": 6,
+      "date": "2017-01-05",
+      "outlet": "Página/12",
+      "title": "La segunda ficha dentro del Estado",
+      "category": "Debates y controversias",
+      "summary": "La nota cuestiona la designación de Talerico por su trabajo previo como abogada del HSBC y plantea posibles conflictos de intereses. Se incorpora como cobertura crítica de la controversia, no como conclusión judicial.",
+      "url": "https://www.pagina12.com.ar/12478-la-segunda-ficha-dentro-del-estado/",
+      "type": "Nota periodística"
+    },
+    {
+      "id": 7,
+      "date": "2017-06-05",
+      "outlet": "iProfesional",
+      "title": "Ducler quería dar información de los Kirchner a cambio de plata",
+      "category": "UIF y actividad institucional",
+      "summary": "La nota reconstruye la llegada de Aldo Ducler a la UIF con una propuesta de entregar información sobre presuntos hechos de corrupción a cambio de una compensación. Menciona que Talerico estaba al frente del organismo en ausencia de Federici.",
+      "url": "https://www.iprofesional.com/legales/250824-ducler-queria-dar-informacion-de-los-kirchner-a-cambio-de-plata",
+      "type": "Nota periodística"
+    },
+    {
+      "id": 8,
+      "date": "2017-10-09",
+      "outlet": "Argentina.gob.ar / UIF",
+      "title": "El Ministro de Finanzas visita la Unidad de Información Financiera",
+      "category": "UIF y actividad institucional",
+      "summary": "El comunicado oficial registra la visita de Luis Caputo a la UIF y su reunión con Mariano Federici y María Eugenia Talerico, en el marco del traslado a nuevas oficinas y del fortalecimiento operativo del organismo.",
+      "url": "https://www.argentina.gob.ar/noticias/el-ministro-de-finanzas-visita-la-unidad-de-informacion-financiera-6",
+      "type": "Comunicado oficial"
+    },
+    {
+      "id": 9,
+      "date": "2017-11-15",
+      "outlet": "Poder Judicial de la Nación",
+      "title": "Causa Salvatore: intervención de la UIF como parte querellante",
+      "category": "UIF y actividad institucional",
+      "summary": "La resolución de la Cámara Federal de Casación Penal documenta la intervención de la UIF como parte querellante en una causa por lavado de activos. Talerico aparece en representación del organismo.",
+      "url": "https://pupilacdn.nyc3.cdn.digitaloceanspaces.com/diariojudicial.public/documentos/000/092/999/000092999.pdf#page=9",
+      "type": "Resolución judicial"
+    },
+    {
+      "id": 10,
+      "date": "2018-01-04",
+      "outlet": "Argentina.gob.ar / UIF",
+      "title": "La UIF comparte con entidades financieras los resultados de la primera evaluación de calidad de reportes de operaciones sospechosas",
+      "category": "UIF y actividad institucional",
+      "summary": "Talerico y el presidente de la UIF presentaron resultados del análisis de 5.616 reportes de operaciones sospechosas correspondientes al segundo semestre de 2016, en una reunión con entidades financieras.",
+      "url": "https://www.argentina.gob.ar/noticias/la-uif-comparte-con-entidades-financieras-los-resultados-de-0",
+      "type": "Comunicado oficial"
+    },
+    {
+      "id": 11,
+      "date": "2018-02-26",
+      "outlet": "La Capital",
+      "title": "La UIF empieza a poner la lupa sobre los honorarios de abogados penalistas",
+      "category": "UIF y actividad institucional",
+      "summary": "La cobertura explica el requerimiento de información sobre honorarios de abogados que intervienen en causas de narcotráfico y corrupción, en el marco de las facultades antilavado de la UIF conducida por Federici y Talerico.",
+      "url": "https://www.lacapital.com.ar/policiales/la-uif-empieza-poner-la-lupa-los-honorarios-abogados-penalistas-n1563217.html",
+      "type": "Nota periodística"
+    },
+    {
+      "id": 12,
+      "date": "2018-03-26",
+      "outlet": "Argentina.gob.ar / Oficina Anticorrupción",
+      "title": "Acuerdo de cooperación entre la Oficina Anticorrupción y la Unidad de Información Financiera",
+      "category": "UIF y actividad institucional",
+      "summary": "La OA y la UIF formalizaron mecanismos para compartir información y fortalecer la prevención y detección de delitos vinculados al lavado de activos. Talerico participó como vicepresidenta de la UIF.",
+      "url": "https://www.argentina.gob.ar/noticias/acuerdo-de-cooperacion-entre-la-oficina-anticorrupcion-y-la-unidad-de-informacion",
+      "type": "Comunicado oficial"
+    },
+    {
+      "id": 13,
+      "date": "2018-04-12",
+      "outlet": "Argentina.gob.ar / UIF",
+      "title": "La UIF presentó el nuevo marco regulatorio para el sistema financiero argentino",
+      "category": "UIF y actividad institucional",
+      "summary": "Talerico participó junto a autoridades del BCRA, CNV y Superintendencia de Seguros en la presentación del impacto de nuevas resoluciones para los esquemas preventivos del sistema financiero y asegurador.",
+      "url": "https://www.argentina.gob.ar/noticias/la-uif-presento-el-nuevo-marco-regulatorio-para-el-sistema-financiero-argentino",
+      "type": "Comunicado oficial"
+    },
+    {
+      "id": 14,
+      "date": "2018-04-13",
+      "outlet": "Argentina.gob.ar / Superintendencia de Seguros",
+      "title": "Encuentro sobre nuevas regulaciones en materia de prevención de lavado de activos y financiamiento del terrorismo",
+      "category": "UIF y actividad institucional",
+      "summary": "El encuentro reunió a reguladores financieros y a la conducción de la UIF para analizar el enfoque basado en riesgos y la aplicación de nuevas reglas de prevención de lavado y financiamiento del terrorismo.",
+      "url": "https://www.argentina.gob.ar/node/77305",
+      "type": "Comunicado oficial"
+    },
+    {
+      "id": 15,
+      "date": "2018-05-04",
+      "outlet": "Argentina.gob.ar / UIF",
+      "title": "La UIF en el II Congreso Internacional de Derecho Penal Económico de la empresa",
+      "category": "UIF y actividad institucional",
+      "summary": "Talerico abrió el congreso y destacó la responsabilidad compartida del sector público y privado en la transparencia corporativa, con paneles sobre lavado de activos, compliance y responsabilidad penal empresaria.",
+      "url": "https://www.argentina.gob.ar/noticias/la-uif-en-el-ii-congreso-internacional-de-derecho-penal-economico-de-la-empresa",
+      "type": "Comunicado oficial"
+    },
+    {
+      "id": 16,
+      "date": "2018-06-14",
+      "outlet": "Argentina.gob.ar / UIF",
+      "title": "Encuentro Anual de Expertos sobre Prevención de LA/FT",
+      "category": "UIF y actividad institucional",
+      "summary": "La publicación registra la participación de Talerico en el encuentro anual de FAPLA sobre efectividad de los sistemas de prevención de lavado de activos y financiación del terrorismo.",
+      "url": "https://www.argentina.gob.ar/noticias/encuentro-anual-de-expertos-sobre-prevencion-de-laft",
+      "type": "Comunicado oficial"
+    },
+    {
+      "id": 17,
+      "date": "2018-06-19",
+      "outlet": "Argentina.gob.ar / UIF",
+      "title": "Desafíos de la UIF en el ejercicio ético del abogado",
+      "category": "UIF y actividad institucional",
+      "summary": "Talerico expuso sobre los deberes de los abogados frente a los estándares de prevención de lavado, el análisis del origen de honorarios y la necesidad de incorporar transparencia e integridad al ejercicio profesional.",
+      "url": "https://www.argentina.gob.ar/noticias/desafios-de-la-uif-en-el-ejercicio-etico-del-abogado",
+      "type": "Comunicado oficial"
+    },
+    {
+      "id": 18,
+      "date": "2019-02-05",
+      "outlet": "El Litoral",
+      "title": "La UIF pidió elevar a juicio la causa contra la familia Kirchner",
+      "category": "UIF y actividad institucional",
+      "summary": "La nota informa que la UIF, como querellante, solicitó elevar a juicio la causa Hotesur por presunto lavado de activos. La presentación fue realizada por el organismo conducido por Federici y Talerico.",
+      "url": "https://www.ellitoral.com.ar/actualidad/2019-2-5-4-0-0-la-uif-pidio-elevar-a-juicio-la-causa-contra-la-familia-kirchner",
+      "type": "Nota periodística"
+    },
+    {
+      "id": 19,
+      "date": "2019-02-08",
+      "outlet": "Poder Judicial de la Nación",
+      "title": "Resolución sobre la intervención de la UIF como querellante",
+      "category": "UIF y actividad institucional",
+      "summary": "La Cámara Federal analiza el recurso presentado por María Eugenia Talerico, en representación de la UIF, para intervenir como querellante en una causa vinculada a presuntos delitos precedentes de lavado.",
+      "url": "https://www.csjn.gov.ar/archivo-cij/adj/pdfs/ADJ-0.011237001550005334.pdf#page=1",
+      "type": "Resolución judicial"
+    },
+    {
+      "id": 20,
+      "date": "2019-04-03",
+      "outlet": "Argentina.gob.ar / UIF",
+      "title": "La Unidad de Información Financiera junto al Ministerio Público Fiscal suscribieron convenios de colaboración",
+      "category": "UIF y actividad institucional",
+      "summary": "La UIF y la Procuración General acordaron fortalecer la cooperación en investigaciones sobre lavado de activos, financiación del terrorismo y delitos económicos. Talerico participó como vicepresidenta del organismo.",
+      "url": "https://www.argentina.gob.ar/noticias/la-unidad-de-informacion-financiera-junto-al-ministerio-publico-fiscal-suscribieron",
+      "type": "Comunicado oficial"
+    },
+    {
+      "id": 21,
+      "date": "2019-04-05",
+      "outlet": "Argentina.gob.ar / UIF",
+      "title": "La Unidad de Información Financiera en el Foro Global de Transparencia y Lucha contra la Corrupción",
+      "category": "UIF y actividad institucional",
+      "summary": "Talerico disertó en Jujuy sobre el papel preventivo de la UIF y su colaboración en causas penales, durante el primer Foro Global de Transparencia y Lucha contra la Corrupción.",
+      "url": "https://www.argentina.gob.ar/noticias/la-unidad-de-informacion-financiera-en-el-foro-global-de-transparencia-y-lucha-contra-la",
+      "type": "Comunicado oficial"
+    },
+    {
+      "id": 22,
+      "date": "2019-12-05",
+      "outlet": "Poder Judicial de la Nación",
+      "title": "Causa Vallés Paradiso: recurso de la UIF ante Casación",
+      "category": "UIF y actividad institucional",
+      "summary": "La resolución de Casación registra recursos interpuestos por María Eugenia Talerico en representación de la UIF como parte querellante. Es un antecedente judicial de su actuación institucional en causas de lavado.",
+      "url": "https://pupilacdn.nyc3.cdn.digitaloceanspaces.com/diariojudicial.public/documentos/000/092/999/000092999.pdf#page=9",
+      "type": "Resolución judicial"
+    },
+    {
+      "id": 23,
+      "date": "2020-01-25",
+      "outlet": "Página/12",
+      "title": "La conducción de la UIF sospechada de encubrir operaciones de lavado de dinero",
+      "category": "Debates y controversias",
+      "summary": "La nota informa una denuncia penal presentada por el diputado Rodolfo Tailhade contra Federici y Talerico por presunto encubrimiento. Se registra como acusación periodística y política, sin atribuir culpabilidad.",
+      "url": "https://www.pagina12.com.ar/243745-la-conduccion-de-la-uif-sospechada-de-encubrir-operaciones-d/",
+      "type": "Nota periodística"
+    },
+    {
+      "id": 24,
+      "date": "2021-01-14",
+      "outlet": "Infobae",
+      "title": "María Eugenia Talerico: “Es hora que en la Argentina se deje de vapulear a las instituciones”",
+      "category": "Entrevistas y declaraciones",
+      "summary": "Entrevista sobre independencia judicial, organismos de control, relación con Estados Unidos y el papel de Será Justicia en el debate institucional argentino.",
+      "url": "https://www.infobae.com/politica/2021/01/14/maria-eugenia-talerico-es-hora-que-en-la-argentina-se-deje-de-vapulear-a-las-instituciones/",
+      "type": "Entrevista"
+    },
+    {
+      "id": 25,
+      "date": "2022-07-16",
+      "outlet": "Radio Rivadavia",
+      "title": "María Eugenia Talerico: “Con el cambio de gobierno la UIF vuelve a estar al servicio de la impunidad”",
+      "category": "Entrevistas y declaraciones",
+      "summary": "En diálogo con Débora Plager, Talerico cuestionó el pedido de absolución de la UIF en la causa Vialidad y expresó su interpretación sobre el cambio de criterio del organismo.",
+      "url": "https://rivadavia.com.ar/noticias/modo-plager/maria-eugenia-talerico-con-el-cambio-de-gobierno-la-uif-vuelve-a-estar-al-servicio-de-la-impunidad-202207161505",
+      "type": "Entrevista radial"
+    },
+    {
+      "id": 26,
+      "date": "2022-08-22",
+      "outlet": "Cadena 3",
+      "title": "Ex vice de la UIF: “Con Cristina los organismos de control fueron cooptados”",
+      "category": "Entrevistas y declaraciones",
+      "summary": "Entrevista en Informados al regreso sobre organismos de control, corrupción sistémica y la actuación de la UIF durante el gobierno anterior. Las expresiones corresponden a la opinión de Talerico.",
+      "url": "https://www.cadena3.com/noticia/informados-al-regreso/ex-vice-de-la-uif-con-cristina-los-organismos-de-control-fueron-cooptados_334116",
+      "type": "Entrevista radial"
+    },
+    {
+      "id": 27,
+      "date": "2022-01-01",
+      "outlet": "Diario Democracia",
+      "title": "Eugenia Talerico se refirió a las PASO de Juntos en Junín",
+      "category": "Actividad política",
+      "summary": "Cobertura local de su participación en Republicanos Unidos, la discusión sobre las PASO y su postura contra las designaciones a dedo en la conformación de listas. La fecha exacta de publicación debe confirmarse en el registro original; se conserva el año indicado por el archivo periodístico.",
+      "url": "https://www.diariodemocracia.com/locales/junin/279372-maria-eugenia-talerico-venimos-competir-dentro-jun/",
+      "type": "Nota periodística"
+    },
+    {
+      "id": 28,
+      "date": "2023-03-29",
+      "outlet": "Posturas / Radio 10",
+      "title": "Republicanos Unidos presentó una charla abierta donde disertará la abogada María Eugenia Talerico",
+      "category": "Actividad política",
+      "summary": "La publicación anuncia una charla pública de Talerico en Bahía Blanca y Punta Alta, bajo el título “La verdadera batalla, la honestidad”, y repasa su actuación como querellante de la UIF.",
+      "url": "https://jorgediegorubio.com.ar/contenido/8386/republicanos-unidos-presento-una-charla-abierta-donde-disertara-la-abogada-maria",
+      "type": "Nota y audio radial"
+    },
+    {
+      "id": 29,
+      "date": "2023-03-31",
+      "outlet": "Canal Siete Bahía Blanca",
+      "title": "“La verdadera batalla, la honestidad”: María Eugenia Talerico brindará una charla pública en Bahía",
+      "category": "Actividad política",
+      "summary": "La nota anuncia una exposición pública sobre honestidad e integridad financiera y presenta su trayectoria como exvicepresidenta de la UIF y referente de Será Justicia.",
+      "url": "https://www.canalsiete.com.ar/c7-noticias/c7-bahia/2023/03/31/la-verdadera-batalla-la-honestidad-maria-eugenia-talerico-brindara-una-charla-publica-en-bahia/amp/",
+      "type": "Nota periodística"
+    },
+    {
+      "id": 30,
+      "date": "2023-05-31",
+      "outlet": "Noticias Argentinas",
+      "title": "Afirman que Marijuan pidió el sobreseimiento a Cristina Kirchner como “favor político” a Massa",
+      "category": "Entrevistas y declaraciones",
+      "summary": "La nota recoge declaraciones de Talerico sobre el pedido fiscal de sobreseimiento en la causa Ruta del Dinero K. Se presenta como su interpretación política del caso, no como hecho probado.",
+      "url": "https://noticiasargentinas.com/politica/para-la-ex-numero-2-de-la-uif-el-sobreseimiento-de-cristina-kirchner-que-dicto-marijuan-responde-a-un-favor-politico-a-massa?output=amp",
+      "type": "Nota periodística"
+    },
+    {
+      "id": 31,
+      "date": "2023-11-13",
+      "outlet": "Sophia Online",
+      "title": "María Eugenia Talerico: “Necesitamos participar, alzar la voz, porque los silenciosos son un gran problema para la Argentina”",
+      "category": "Entrevistas y declaraciones",
+      "summary": "Conversación sobre justicia, participación ciudadana y la importancia de involucrarse en los debates públicos. Repasa su recorrido como abogada, exvicepresidenta de la UIF y candidata.",
+      "url": "https://www.sophiaonline.com.ar/maria-eugenia-talerico-los-silenciosos-son-un-gran-problema-para-la-argentina/",
+      "type": "Entrevista"
+    },
+    {
+      "id": 32,
+      "date": "2023-11-27",
+      "outlet": "Todo Noticias / TN",
+      "title": "María Eugenia Talerico: “Massa giró un presupuesto totalmente dibujado”",
+      "category": "Entrevistas y declaraciones",
+      "summary": "Fragmento de Desde el Llano en el que Talerico cuestiona el doble rol de Sergio Massa y plantea objeciones sobre el uso de recursos públicos y la legislación de financiamiento electoral.",
+      "url": "https://www.youtube.com/watch?v=zjfEPBDSODg",
+      "type": "Entrevista audiovisual"
+    },
+    {
+      "id": 33,
+      "date": "2023-12-03",
+      "outlet": "Infobae",
+      "title": "Qué dijo María Eugenia Talerico, ex integrante de la UIF, al comunicar que no formará parte del gobierno de Javier Milei",
+      "category": "Actividad política",
+      "summary": "La nota informa que Talerico decidió no asumir la Dirección Nacional de Migraciones, cargo para el que había sido convocada, y reproduce su anuncio público.",
+      "url": "https://www.infobae.com/politica/2023/12/03/maria-eugenia-talerico-no-acepto-ser-la-directora-de-migraciones-del-gobierno-de-javier-milei/",
+      "type": "Nota periodística"
+    },
+    {
+      "id": 34,
+      "date": "2024-12-08",
+      "outlet": "MDZ Online",
+      "title": "María Eugenia Talerico: “CFK va a obtener más beneficios judiciales con Milei que con Alberto Fernández”",
+      "category": "Actividad política",
+      "summary": "Entrevista en la que cuestionó al gobierno de Javier Milei por el tratamiento de Ficha Limpia y planteó sospechas sobre acuerdos políticos. Se registra como opinión y denuncia de la entrevistada.",
+      "url": "https://www.mdzol.com/politica/2024/12/8/maria-eugenia-talerico-cfk-va-obtener-mas-beneficios-judiciales-con-milei-que-con-alberto-fernandez-1835569.html",
+      "type": "Entrevista"
+    },
+    {
+      "id": 35,
+      "date": "2025-05-06",
+      "outlet": "REALPOLITIK.FM",
+      "title": "María Eugenia Talerico: “Javier Milei terminó reproduciendo los peores vicios del kirchnerismo”",
+      "category": "Actividad política",
+      "summary": "Entrevista radial sobre su distanciamiento del oficialismo, la política de alianzas y la decisión de construir Potencia como alternativa en la provincia de Buenos Aires.",
+      "url": "https://realpolitik.com.ar/nota/65062/maria-eugenia-talerico-javier-milei-termino-reproduciendo-los-peores-vicios-del-kirchnerismo/",
+      "type": "Entrevista radial"
+    },
+    {
+      "id": 36,
+      "date": "2025-05-21",
+      "outlet": "Posturas / Radio 10",
+      "title": "“Yo estoy construyendo una alternativa porque hay un problema de valores y de institucionalidad”",
+      "category": "Actividad política",
+      "summary": "Entrevista realizada durante una recorrida por Bahía Blanca y Punta Alta. Talerico explica la construcción territorial de Potencia y su intención de ofrecer una alternativa por fuera de la polarización.",
+      "url": "https://jorgediegorubio.com.ar/contenido/12942/yo-estoy-construyendo-una-alternativa-porque-hay-un-problema-de-valores-y-de-ins",
+      "type": "Entrevista radial"
+    },
+    {
+      "id": 37,
+      "date": "2025-06-26",
+      "outlet": "Diario Núcleo",
+      "title": "María Eugenia Talerico visitó Pergamino y presentó “Potencia”, su nuevo espacio",
+      "category": "POTENCIA y comunicaciones",
+      "summary": "Entrevista sobre la presentación de Potencia en Pergamino, la construcción de una alternativa política y su desencanto con el rumbo de La Libertad Avanza.",
+      "url": "https://diarionucleo.com/ciudad/pergamino/275060-maria-eugenia-talerico-visito-pergamino-presento-p/",
+      "type": "Entrevista"
+    },
+    {
+      "id": 38,
+      "date": "2025-07-05",
+      "outlet": "MDZ Online",
+      "title": "María Eugenia Talerico: “Han conurbanizado la provincia de Buenos Aires”",
+      "category": "POTENCIA y comunicaciones",
+      "summary": "Entrevista sobre la creación de Potencia, su candidatura bonaerense y la propuesta de convertir a la provincia en motor del cambio productivo e institucional.",
+      "url": "https://www.mdzol.com/politica/2025/7/5/maria-eugenia-talerico-han-conurbanizado-la-provincia-buenos-aires-1882652.html",
+      "type": "Entrevista"
+    },
+    {
+      "id": 39,
+      "date": "2025-07-10",
+      "outlet": "Infobae",
+      "title": "Uno por uno, cómo quedaron conformados los 10 frentes electorales para las elecciones en PBA",
+      "category": "POTENCIA y comunicaciones",
+      "summary": "La cobertura describe la conformación del frente Potencia, sus partidos integrantes y la presentación ante la Junta Electoral bonaerense para competir en las elecciones provinciales.",
+      "url": "https://www.infobae.com/politica/2025/07/10/uno-por-uno-como-quedaron-conformados-los-frentes-electorales-para-las-elecciones-en-pba/",
+      "type": "Nota periodística"
+    },
+    {
+      "id": 40,
+      "date": "2025-07-22",
+      "outlet": "Radio Buenos Aires AM 1350",
+      "title": "“Potencia” se presenta con listas propias: el nuevo espacio de Talerico en la provincia",
+      "category": "POTENCIA y comunicaciones",
+      "summary": "La radio informa la presentación de Potencia, su integración partidaria y la organización de listas en más de 70 municipios bonaerenses y las ocho secciones electorales.",
+      "url": "https://www.radiobuenosaires.com.ar/potencia-se-presenta-con-listas-propias-el-nuevo-espacio-de-talerico-en-la-provincia",
+      "type": "Entrevista radial"
+    },
+    {
+      "id": 41,
+      "date": "2025-08-02",
+      "outlet": "LU22 Radio Tandil",
+      "title": "Entrevista. Talerico: “Hay que tener convicciones muy firmes porque siempre te tratan de mover”",
+      "category": "Entrevistas y declaraciones",
+      "summary": "Conversación sobre su trayectoria personal, convicciones políticas, campaña electoral y un paquete de reformas que buscaría impulsar desde el Congreso.",
+      "url": "https://www.lu22.com.ar/nota-talerico-hay-que-tener-convicciones-muy-firmes-porque-siempre-te-tratan-de-mover-80052",
+      "type": "Entrevista radial"
+    },
+    {
+      "id": 42,
+      "date": "2025-08-10",
+      "outlet": "7500",
+      "title": "María Eugenia Talerico: entre la realidad de la campaña y el sueño de una nueva Argentina",
+      "category": "POTENCIA y comunicaciones",
+      "summary": "Entrevista realizada durante una visita a Tres Arroyos. Talerico presenta la propuesta de Potencia, su enfoque republicano y liberal y la necesidad de sumar ciudadanos a la política.",
+      "url": "https://7500.com.ar/2025/08/10/maria-eugenia-talerico-entre-la-realidad-de-la-campana-y-el-sueno-de-una-nueva-argentina/",
+      "type": "Entrevista"
+    },
+    {
+      "id": 43,
+      "date": "2025-09-06",
+      "outlet": "YouTube / El Presto",
+      "title": "María Eugenia Talerico sin filtros: “El gobierno EXPLOTA desde adentro”",
+      "category": "Entrevistas y declaraciones",
+      "summary": "Entrevista audiovisual sobre Potencia, la campaña bonaerense, el gobierno de Milei, la oposición y sus críticas a la falta de transparencia en el manejo de recursos públicos.",
+      "url": "https://www.youtube.com/watch?v=KLNv9OoLkrc",
+      "type": "Entrevista audiovisual"
+    },
+    {
+      "id": 44,
+      "date": "2025-09-24",
+      "outlet": "La Nueva Radio Suárez",
+      "title": "María Eugenia Talerico trabaja para combatir la corrupción de cara a las elecciones de octubre",
+      "category": "POTENCIA y comunicaciones",
+      "summary": "Entrevista sobre su candidatura por Potencia, corrupción estructural, auditoría de fondos públicos, controles institucionales y reformas laborales, educativas y sanitarias.",
+      "url": "https://www.lanuevaradiosuarez.com.ar/politica/maria-eugenia-talerico-trabaja-para-combatir-la-corrupcion-de-cara-a-las-elecciones-de-octubre-76678.html",
+      "type": "Entrevista radial"
+    },
+    {
+      "id": 45,
+      "date": "2025-10-05",
+      "outlet": "La Opinión de Pergamino",
+      "title": "Eugenia Talerico: “Queremos llevar decencia y desarrollo, la política no puede seguir en bancarrota moral”",
+      "category": "POTENCIA y comunicaciones",
+      "summary": "Entrevista sobre el espacio Potencia, desarrollo productivo, rol del campo, crisis bonaerense y la necesidad de una dirigencia basada en transparencia e integridad.",
+      "url": "https://laopinionline.ar/articulo/eugenia-talerico-queremos-llevar-decencia-y-desarrollo-la-politica-no-puede-seguir-en-bancarrota-moral",
+      "type": "Entrevista"
+    },
+    {
+      "id": 46,
+      "date": "2025-10-06",
+      "outlet": "El Eco de Tandil",
+      "title": "María Eugenia Talerico: “Mi motor es tratar de regenerar el sistema político”",
+      "category": "Entrevistas y declaraciones",
+      "summary": "Entrevista en El Eco Streaming sobre corrupción, su lectura del gobierno y la oposición, y la construcción de una alternativa política republicana.",
+      "url": "https://www.eleco.com.ar/el-eco-streaming/maria-eugenia-talerico-mi-motor-es-tratar-de-regenerar-el-sistema-politico",
+      "type": "Entrevista audiovisual"
+    },
+    {
+      "id": 47,
+      "date": "2025-10-07",
+      "outlet": "La Noticia 1",
+      "title": "María Eugenia Talerico: “Salí a construir una alternativa porque la lucha contra la corrupción dejó de ser prioridad”",
+      "category": "POTENCIA y comunicaciones",
+      "summary": "Entrevista extensa sobre sus propuestas legislativas, la creación de Potencia, su experiencia en la UIF y su evaluación de la agenda anticorrupción de los distintos gobiernos.",
+      "url": "https://www.lanoticia1.com/noticia/maria-eugenia-talerico-sali-a-construir-una-alternativa-porque-la-lucha-contra-la-corrupcion-dejo-de-ser-prioridad",
+      "type": "Entrevista"
+    },
+    {
+      "id": 48,
+      "date": "2025-10-08",
+      "outlet": "Semanario Regional",
+      "title": "“Potencia es la única fuerza que viene a regenerar el sistema político”",
+      "category": "POTENCIA y comunicaciones",
+      "summary": "Entrevista durante una visita a Escobar en la Fiesta Nacional de la Flor. Aborda la construcción de Potencia, la ética institucional y el caso José Luis Espert desde la perspectiva de Talerico.",
+      "url": "https://semanario-regional.com.ar/potencia-es-la-unica-fuerza-que-viene-a-regenerar-el-sistema-politico/",
+      "type": "Entrevista"
+    },
+    {
+      "id": 49,
+      "date": "2025-10-09",
+      "outlet": "REALPOLITIK.FM",
+      "title": "María Eugenia Talerico: “El acto en el Movistar Arena fue un insulto a la sociedad”",
+      "category": "Entrevistas y declaraciones",
+      "summary": "Entrevista sobre la campaña electoral, las internas de La Libertad Avanza y cuestionamientos de Talerico a la gestión y la transparencia del oficialismo.",
+      "url": "https://realpolitik.com.ar/nota/69002/maria-eugenia-talerico-el-acto-en-el-movistar-arena-fue-un-insulto-a-la-sociedad/realpolitik.fm",
+      "type": "Entrevista radial"
+    },
+    {
+      "id": 50,
+      "date": "2025-12-05",
+      "outlet": "REALPOLITIK.FM",
+      "title": "María Eugenia Talerico: “Detrás del fútbol hay un entramado de lavado de dinero, evasión y política”",
+      "category": "Entrevistas y declaraciones",
+      "summary": "Entrevista sobre denuncias e investigaciones relacionadas con Sur Finanzas y la AFA. Talerico explica la importancia de seguir la ruta del dinero y detectar beneficiarios reales; las afirmaciones se atribuyen a la entrevistada.",
+      "url": "https://realpolitik.com.ar/nota/69929/maria-eugenia-talerico-detras-del-futbol-hay-un-entramado-de-lavado-de-dinero-evasion-y-politica/",
+      "type": "Entrevista radial"
+    },
+    {
+      "id": 51,
+      "date": "2025-12-17",
+      "outlet": "Cadena 3",
+      "title": "Talerico reclamó investigar la “ruta del dinero” en las denuncias contra Tapia",
+      "category": "Entrevistas y declaraciones",
+      "summary": "En diálogo con Cadena 3, Talerico pidió investigar el origen de fondos y posibles testaferros en denuncias que involucran a dirigentes de la AFA. La nota recoge sus planteos y describe una investigación en curso.",
+      "url": "https://www.cadena3.com/amp/noticia/radioinforme-3/talerico-reclamo-investigar-la-ruta-del-dinero-en-las-denuncias-contra-tapia_498934",
+      "type": "Entrevista radial"
+    },
+    {
+      "id": 52,
+      "date": "2026-07-07",
+      "outlet": "Marcelo Fernández",
+      "title": "Talerico denunció una red de negocios en la AFA y apuntó contra la Justicia: “El gran problema de la Argentina es la impunidad”",
+      "category": "Entrevistas y declaraciones",
+      "summary": "Entrevista sobre investigaciones por presuntas maniobras de administración fraudulenta y lavado vinculadas a la dirigencia del fútbol. Talerico reclamó reformas judiciales y mayor investigación financiera.",
+      "url": "https://marcelofernandez.com.ar/2026/07/07/talerico-denuncio-una-red-de-negocios-en-la-afa-y-apunto-contra-la-justicia-el-gran-problema-de-la-argentina-es-la-impunidad/",
+      "type": "Entrevista"
+    },
+    {
+      "id": 53,
+      "date": "2026-07-29",
+      "outlet": "NewsDigitales",
+      "title": "María Eugenia Talerico analiza los principales desafíos de la política argentina",
+      "category": "Entrevistas y declaraciones",
+      "summary": "Entrevista en El Living sobre su recorrido profesional, su paso por la UIF, la coyuntura política y la necesidad de una alternativa de centroderecha. Fecha y título tomados del registro audiovisual del medio.",
+      "url": "https://www.youtube.com/watch?v=xe4E8xRu7zc",
+      "type": "Entrevista audiovisual"
+    },
+    {
+      "id": 54,
+      "date": "2026-09-06",
+      "outlet": "Ricardo Raúl Benedetti",
+      "title": "Talerico: “En la Provincia, del peronismo pasamos a La Libertad Avanza casi sin ningún tipo de escalas”",
+      "category": "POTENCIA y comunicaciones",
+      "summary": "Crónica y entrevista en un encuentro de Potencia en Pilar. Talerico cuestiona la continuidad de dirigentes entre espacios políticos y plantea una construcción territorial alternativa.",
+      "url": "https://ricardobenedetti.com/2026/09/06/talerico-en-la-provincia-del-peronismo-pasamos-a-la-libertad-avanza-casi-sin-ningun-tipo-de-escalas/",
+      "type": "Entrevista"
+    },
+    {
+      "id": 55,
+      "date": "2026-10-14",
+      "outlet": "PolíticAnalizada",
+      "title": "María Eugenia Talerico: “Milei falló en su promesa de terminar con la casta”",
+      "category": "Entrevistas y declaraciones",
+      "summary": "Entrevista sobre corrupción, causas judiciales abiertas, funcionamiento de la Justicia y la construcción de una alternativa política con horizonte en 2027.",
+      "url": "https://politicanalizada.com.ar/entrevistas/maria-eugenia-talerico---milei-fallo-en-la-promesa-de-terminar-con-la-casta-_a6aced65b20a9aaff76b05ddc",
+      "type": "Entrevista"
+    },
+    {
+      "id": 56,
+      "date": "2026-10-27",
+      "outlet": "ANDigital",
+      "title": "Talerico fulminó a Milei: “Está desbordado, es agresivo y hace un show para un público muy afín”",
+      "category": "Entrevistas y declaraciones",
+      "summary": "Entrevista sobre la conducta presidencial, las promesas de campaña, las denuncias de corrupción que involucran a funcionarios y la necesidad de una alternativa republicana.",
+      "url": "https://www.andigital.com.ar/nota/144541/talerico-fulmino-a-milei-esta-desbordado-es-agresivo-y-hace-un-show-para-un-publico-muy-afin/",
+      "type": "Entrevista"
+    },
+    {
+      "id": 57,
+      "date": "2026-11-24",
+      "outlet": "Infobae",
+      "title": "La Justicia desestimó una denuncia por presuntos negocios irregulares de empresarios argentinos en Venezuela",
+      "category": "Actividad política",
+      "summary": "La nota informa que la Justicia archivó una denuncia presentada por Talerico y Álvaro de Lamadrid tras un dictamen fiscal por inexistencia de delito. Es un registro relevante de su actividad pública y del desenlace judicial del planteo.",
+      "url": "https://www.infobae.com/judiciales/2026/11/24/la-justicia-desestimo-una-denuncia-por-presuntos-negocios-irregulares-de-empresarios-argentinos-en-venezuela/",
+      "type": "Nota judicial"
+    }
+  ]
+}
