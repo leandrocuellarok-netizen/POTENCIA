@@ -41,3 +41,15 @@
 .hero-layout.wrap>.x-live-panel{grid-column:2;grid-row:1;min-width:0}
 @media(min-width:701px){.hero-layout.wrap{grid-template-columns:minmax(0,1fr) 300px}}
 @media(max-width:700px){.hero-layout.wrap{width:calc(100% - 40px);grid-template-columns:1fr}.hero-layout.wrap>.hero,.hero-layout.wrap>.x-live-panel{grid-column:1;grid-row:auto}}
+
+
+/* Alinear la navegación principal al centro y reservar el logo a la derecha */
+.header-inner{position:relative;justify-content:center}
+.head-right{width:100%;margin:0;align-items:center}
+.head-right nav{justify-content:center}
+.brand-secondary{position:absolute;right:0;top:50%;transform:translateY(-50%);margin:0}
+@media(max-width:700px){
+  .header-inner{justify-content:center}
+  .head-right{width:auto;margin:0}
+  .brand-secondary{right:0}
+}
