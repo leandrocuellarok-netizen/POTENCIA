@@ -75,7 +75,9 @@ function resolveLocal(fromFile, raw) {
 }
 
 for (const [file, doc] of documents) {
-  for (const match of doc.html.matchAll(/\b(?:href|src)\s*=\s*(["'])(.*?)\1/gi)) {
+  // Validate HTML markup only; ignore inline JavaScript strings that generate href/src attributes.
+  const markup = doc.html.replace(/(<script\b[^>]*>)[\s\S]*?(<\/script>)/gi, '$1$2');
+  for (const match of markup.matchAll(/\b(?:href|src)\s*=\s*(["'])(.*?)\1/gi)) {
     const raw = match[2].trim();
     if (!raw || raw.startsWith('data:') || raw.startsWith('blob:') || /^(?:[a-z][a-z\d+.-]*:|\/\/)/i.test(raw)) {
       if (/^https?:\/\//i.test(raw)) checkedExternal++;
