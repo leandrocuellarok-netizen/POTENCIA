@@ -1,0 +1,37 @@
+name: Refresh Republican AI Radar
+
+on:
+  schedule:
+    - cron: "0 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: republican-radar-refresh
+  cancel-in-progress: true
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Retrieve and normalize RSS updates
+        run: node scripts/update-radar.mjs
+      - name: Commit new feed
+        run: |
+          if git diff --quiet -- observatorio/radar-feed.json; then
+            echo "No new radar records."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add observatorio/radar-feed.json
+          git commit -m "Refresh Republican AI Radar feed"
+          git push
