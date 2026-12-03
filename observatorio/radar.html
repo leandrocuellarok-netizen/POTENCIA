@@ -52,5 +52,24 @@
 </section></div>
 <div class="radar-method"><p class="eyebrow light">Criterio editorial</p><strong>Una noticia no es una sentencia.</strong><p>Se diferencia entre condena, procesamiento, imputación, denuncia e investigación. Cada ficha resume el hecho en pocas líneas y enlaza al medio o documento fuente. El radar no atribuye culpabilidad fuera de lo resuelto judicialmente.</p></div>
 <p class="radar-live">Actualización automática prevista cada 6 horas desde GitHub Actions. Las novedades capturadas por fuentes RSS se publicarán como “seguimiento pendiente de verificación”; no se presentarán como hechos probados.</p>
+<section class="section wrap" id="novedades-automaticas"><div class="section-heading"><div><p class="eyebrow">Monitoreo programado</p><h2>Señales <span>recientes</span></h2></div><p class="section-intro">Capturas RSS de las últimas dos semanas. Cada novedad queda pendiente de verificación editorial.</p></div><div class="radar-split"><section class="radar-column"><h2><span>REPÚBLICA</span></h2><div id="feed-republica"><p class="radar-live">Cargando señales...</p></div></section><section class="radar-column bad"><h2><span>SIN REPÚBLICA</span></h2><div id="feed-sin-republica"><p class="radar-live">Cargando señales...</p></div></section></div><p class="radar-live" id="feed-updated"></p></section>
+<script>
+(async function(){
+ const safe = s => String(s || "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+ try {
+  const response = await fetch("radar-feed.json?v=" + Date.now(), {cache:"no-store"});
+  const data = await response.json();
+  for (const [key, section] of [["republica","feed-republica"],["sin-republica","feed-sin-republica"]]) {
+   const target = document.getElementById(section);
+   const items = (data.items || []).filter(x => x.section === key).slice(0,8);
+   target.innerHTML = items.length ? items.map(x => '<article class="radar-item"><div class="radar-meta"><span>'+safe(x.source)+'</span><span>'+new Date(x.publishedAt).toLocaleDateString("es-AR")+'</span></div><h3>'+safe(x.title)+'</h3><p>'+safe(x.summary)+'</p><span class="status">'+safe(x.status)+'</span><p><a href="'+safe(x.url)+'" target="_blank" rel="noopener noreferrer">Abrir medio ↗</a></p></article>').join("") : '<p class="radar-live">Sin novedades nuevas detectadas en las fuentes consultadas.</p>';
+  }
+  document.getElementById("feed-updated").textContent = data.updatedAt ? "Última consulta automatizada: " + new Date(data.updatedAt).toLocaleString("es-AR") : "El primer barrido automático se ejecutará según la programación de GitHub Actions.";
+ } catch(e) {
+  document.getElementById("feed-republica").textContent = "El feed automático todavía no está disponible.";
+  document.getElementById("feed-sin-republica").textContent = "El feed automático todavía no está disponible.";
+ }
+})();
+</script>
 <div class="observatory-docs"><a href="index.html">Volver al Observatorio ↗</a><a href="metodologia.html">Metodología ↗</a><a href="fuentes.html">Fuentes ↗</a></div>
 </section></main><footer class="footer"><div class="wrap footer-grid"><div><p class="footer-label">Canales oficiales</p><a href="https://x.com/eugetale" target="_blank" rel="noopener noreferrer">X · María Eugenia Talerico</a><a href="https://x.com/PotenciaBA" target="_blank" rel="noopener noreferrer">X · POTENCIA</a></div><div><p>Provincia de Buenos Aires</p></div></div><div class="wrap footer-bottom"><span>© 2026 POTENCIA</span><span>Provincia de Buenos Aires</span></div></footer><script src="../script.js" defer></script></body></html>
