@@ -19,3 +19,17 @@
 
 /* Encabezado con un único logo completo a la derecha */
 .header-inner{justify-content:flex-end}.head-right{margin-right:auto}.brand-secondary{width:112px;height:104px;margin-left:20px}.hero{grid-template-columns:1fr}.hero-copy{max-width:760px}.hero-baseline{left:0}@media(max-width:900px){.brand-secondary{width:88px;height:88px;margin-left:12px}}@media(max-width:700px){.header-inner{justify-content:space-between}.head-right{margin-right:0}.brand-secondary{width:60px;height:64px;margin-left:0}}
+
+
+/* Panel lateral de cronologías oficiales de X en portada */
+.hero-layout{width:min(1420px,calc(100% - 56px));margin:0 auto;display:grid;grid-template-columns:minmax(0,1fr) 330px;gap:34px;align-items:start}
+.hero-layout .hero{width:100%;margin:0;min-width:0}
+.x-live-panel{position:sticky;top:18px;margin-top:36px;max-height:calc(100vh - 36px);overflow-y:auto;padding:20px;background:#fff;border:1px solid var(--line);box-shadow:0 8px 28px #211d200a;scrollbar-width:thin}
+.x-live-heading h2{margin:0 0 7px;font:500 25px/1.1 var(--serif)}
+.x-live-heading>p:last-child{margin:0 0 16px;color:var(--muted);font-size:11px;line-height:1.6}
+.x-feed{padding-top:13px;margin-top:13px;border-top:1px solid var(--line)}
+.x-feed h3{margin:0 0 8px;font:600 16px var(--serif)}
+.x-feed .twitter-timeline{display:block;min-height:80px;color:var(--wine);font-size:11px}
+.x-live-note{margin:14px 0 0;color:#817a7d;font-size:9px;line-height:1.55}
+@media(max-width:1100px){.hero-layout{grid-template-columns:minmax(0,1fr) 290px;gap:22px}.x-live-panel{padding:15px}}
+@media(max-width:800px){.hero-layout{width:calc(100% - 40px);grid-template-columns:1fr;gap:0}.hero-layout .hero{min-height:auto}.x-live-panel{position:static;max-height:none;margin:0 0 50px}.x-feed .twitter-timeline{min-height:100px}}
