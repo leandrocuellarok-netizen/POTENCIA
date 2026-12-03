@@ -1,0 +1,105 @@
+{
+  "updatedAt": "2026-12-03",
+  "items": [
+    {
+      "date": "2026-10-01",
+      "region": "Suiza",
+      "country": "Suiza",
+      "topic": "Prevención de lavado",
+      "source": "Consejo Federal de Suiza",
+      "title": "Suiza activa nuevas reglas contra el lavado y un registro de beneficiarios finales",
+      "summary": "Desde el 1 de octubre de 2026 entran en vigor la reforma de la ley antilavado y la norma de transparencia de personas jurídicas. El esquema crea un registro de beneficiarios efectivos e incorpora debida diligencia para ciertas actividades de asesoramiento de alto riesgo.",
+      "url": "https://www.fdfa.admin.ch/en/newnsb/x3sKLxCJ6S3dQJtfvy0Tb"
+    },
+    {
+      "date": "2026-01-28",
+      "region": "Suiza",
+      "country": "Suiza",
+      "topic": "Estrategia anticorrupción",
+      "source": "Consejo Federal de Suiza",
+      "title": "Estrategia Anticorrupción 2026–2029: prevención, transparencia y evaluación",
+      "summary": "El Consejo Federal aprobó una estrategia que prioriza áreas administrativas expuestas a riesgos, la vulnerabilidad de empresas suizas frente a la corrupción en el extranjero y la aplicación de indicadores para evaluar cada medida.",
+      "url": "https://www.agov.admin.ch/en/newnsb/syBQpKw2vsJej8pI-NaQL"
+    },
+    {
+      "date": "2026-06-01",
+      "region": "Europa",
+      "country": "Unión Europea",
+      "topic": "Marco legal anticorrupción",
+      "source": "Comisión Europea",
+      "title": "Entra en vigor un marco europeo armonizado para combatir la corrupción",
+      "summary": "La nueva directiva establece definiciones comunes de delitos de corrupción, contempla soborno, malversación, tráfico de influencias y obstrucción de la justicia, y fija estándares mínimos de sanciones y prevención para los Estados miembros.",
+      "url": "https://commission.europa.eu/news-and-media/news/stronger-eu-wide-rules-fight-corruption-take-effect-2026-06-01_en"
+    },
+    {
+      "date": "2026-05-11",
+      "region": "Europa",
+      "country": "Unión Europea",
+      "topic": "Política pública y estrategia",
+      "source": "Comisión Europea",
+      "title": "La Comisión Europea abre una consulta para su primera Estrategia Anticorrupción",
+      "summary": "La consulta pública y el llamado a aportar evidencia buscan definir prioridades comunes para prevenir, detectar e investigar la corrupción, recuperar activos y fortalecer una cultura de integridad. La estrategia se encontraba en preparación al publicarse la convocatoria.",
+      "url": "https://commission.europa.eu/news-and-media/news/commission-seeks-views-eu-anti-corruption-strategy-2026-05-11_en"
+    },
+    {
+      "date": "2026-10-20",
+      "region": "Estados Unidos",
+      "country": "Estados Unidos",
+      "topic": "Protección de denunciantes",
+      "source": "Departamento de Justicia de Estados Unidos",
+      "title": "El Departamento de Justicia anuncia incentivos económicos para denunciantes de fraude",
+      "summary": "El programa WHIP prevé recompensas iniciales para información que conduzca a cargos penales en determinadas áreas de fraude contra programas federales. Es un mecanismo anunciado por el Departamento de Justicia; su alcance y aplicación deben evaluarse con resultados posteriores.",
+      "url": "https://www.justice.gov/opa/pr/justice-department-announces-innovative-whistleblower-rewards-program-combat-fraud"
+    },
+    {
+      "date": "2026-06-16",
+      "region": "Estados Unidos",
+      "country": "Estados Unidos",
+      "topic": "Datos públicos y control",
+      "source": "U.S. Government Accountability Office",
+      "title": "La GAO pide mejorar la interoperabilidad de datos para prevenir errores y fraude",
+      "summary": "La auditoría detectó problemas de calidad y gestión en fuentes de datos federales utilizadas para verificar la elegibilidad de beneficiarios. Recomienda estándares y coordinación para que las agencias puedan compartir información y reforzar controles.",
+      "url": "https://www.gao.gov/products/gao-26-107466"
+    },
+    {
+      "date": "2026-03-24",
+      "region": "Estados Unidos",
+      "country": "Estados Unidos",
+      "topic": "Integridad institucional",
+      "source": "OCDE",
+      "title": "La OCDE publica una evaluación 2026 del sistema de integridad de Estados Unidos",
+      "summary": "El informe examina reglas y prácticas sobre lobby, conflictos de interés, financiamiento político, acceso a información y ética judicial. También identifica áreas donde la publicación proactiva de datos y la supervisión pueden fortalecerse.",
+      "url": "https://www.oecd.org/en/publications/anti-corruption-and-integrity-outlook-2026_0c8910f8-en/united-states_1d9a74d5-en.html"
+    },
+    {
+      "date": "2026-08-04",
+      "region": "Canadá",
+      "country": "Canadá",
+      "topic": "Transparencia e influencia",
+      "source": "Public Safety Canada",
+      "title": "Canadá pone en marcha un registro público de actividades de influencia extranjera",
+      "summary": "La ley y sus reglamentos entraron en vigor y establecieron un registro público supervisado por un comisionado independiente. Determinados acuerdos con mandantes extranjeros para influir en procesos políticos o gubernamentales deben registrarse.",
+      "url": "https://www.canada.ca/en/public-safety-canada/news/2026/08/government-of-canada-establishes-foreign-influence-registry.html"
+    },
+    {
+      "date": "2026-09-01",
+      "region": "Canadá",
+      "country": "Canadá",
+      "topic": "Compras públicas e integridad",
+      "source": "Public Services and Procurement Canada",
+      "title": "Canadá informa resultados de su oficina de integridad de proveedores",
+      "summary": "El informe fiscal 2025–2026 describe verificaciones de integridad previas a contratos, medidas de suspensión o inhabilitación y controles sobre proveedores. Reporta 32.215 solicitudes de verificación y 12 determinaciones de inelegibilidad en el período.",
+      "url": "https://www.canada.ca/en/public-services-procurement/corporate/transparency/addressing-misconduct-wrongdoing/2025-2026.html"
+    },
+    {
+      "date": "2026-09-01",
+      "region": "Canadá",
+      "country": "Canadá",
+      "topic": "Antisoborno y cooperación",
+      "source": "Global Affairs Canada",
+      "title": "Canadá presenta su informe anual de lucha contra el soborno internacional",
+      "summary": "El informe 2025–2026 detalla cooperación entre autoridades, medidas de integridad en compras públicas, controles de beneficiarios efectivos, aplicación de la ley contra el soborno de funcionarios extranjeros y seguimiento de recomendaciones de la OCDE.",
+      "url": "https://www.international.gc.ca/transparency-transparence/bribery-corruption/2025-2026.aspx?lang=eng"
+    }
+  ]
+}
