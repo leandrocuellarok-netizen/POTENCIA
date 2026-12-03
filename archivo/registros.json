@@ -1,6 +1,6 @@
 {
   "updatedAt": "2026-12-03",
-  "count": 72,
+  "count": 74,
   "records": [
     {
       "id": 122,
@@ -243,6 +243,16 @@
       "type": "Entrevista radial"
     },
     {
+      "id": 201,
+      "date": "2026-03-18",
+      "outlet": "Radio Rivadavia",
+      "title": "María Eugenia Talerico: “Adorni daba lecciones de moral y metió a su mujer en el avión”",
+      "category": "Actualidad y novedades",
+      "summary": "Entrevista en Vamos Rivadavia con Guadalupe Vázquez sobre el uso del avión presidencial y las controversias públicas vinculadas con Manuel Adorni. Las críticas se atribuyen a Talerico.",
+      "url": "https://rivadavia.com.ar/noticias/vamos-rivadavia/maria-eugenia-talerico-adorni-daba-lecciones-de-moral-y-metio-a-su-mujer-en-el-avion-mandando-al-frente-al-presidente",
+      "type": "Entrevista radial"
+    },
+    {
       "id": 103,
       "date": "2026-02-11",
       "outlet": "El Cronista",
@@ -390,6 +400,16 @@
       "category": "Actualidad y novedades",
       "summary": "Publicación de prensa o entrevista vinculada con la actividad pública, las posiciones institucionales o la construcción política de María Eugenia Talerico. Las declaraciones y valoraciones se atribuyen a la entrevistada o al medio; no se presentan como hechos probados.",
       "url": "https://www.radiobuenosaires.com.ar/maria-e-talerico-el-lado-b-de-la-politica-y-el-combate-a-la-casta",
+      "type": "Entrevista radial"
+    },
+    {
+      "id": 200,
+      "date": "2025-09-30",
+      "outlet": "Radio GABAL 104.1",
+      "title": "María Eugenia Talerico en GABAL: la pelea contra la corrupción es esencial para recuperar la confianza",
+      "category": "Actualidad y novedades",
+      "summary": "Entrevista a la entonces candidata a diputada nacional por Potencia sobre su trayectoria, su paso por la UIF, la integridad pública y la campaña bonaerense.",
+      "url": "https://www.radiogabal.com.ar/index.php/component/content/article/maria-eugenia-talerico-en-gabal-la-pelea-contra-la-corrupcion-es-esencial-para-recuperar-la-confianza?Itemid=0&catid=13&layout=blog",
       "type": "Entrevista radial"
     },
     {
